@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Faber</title>
+<meta name="claude:search" content="Dark personal site and resume for Joshua Faber, a Linux systems engineer who builds open-source Android apps and games. Opens with a large name and a row of app screens on black, then projects with screenshots, what each app connects to, how he works, and a full resume. A developer portfolio.">
+<meta name="description" content="Joshua Faber is a Linux systems engineer who builds free, open-source Android apps and games.">
+<meta property="og:title" content="Joshua Faber">
+<meta property="og:description" content="Linux systems engineer and open-source developer">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="me" href="#top">Joshua Faber</a>
+  <nav aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#how-i-work">How I work</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- Intro -->
+<section class="hero">
+  <div class="intro">
+    <h1>Joshua Faber</h1>
+    <div><p class="lead">Linux systems engineer and open-source developer</p><p>I look after Linux systems for a living. In my own time I make free Android apps and games, with the source open for anyone to read, change and share.</p><p class="links"><a class="button" href="#resume">Resume</a><a href="https://github.com/lionblaze55">GitHub</a><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a><a href="mailto:jmf1@pm.me">Email</a></p></div>
+  </div>
+  <div class="strip"><a href="#redline"><img src="img/redline.webp" alt="Redline"></a><a href="#aquilo"><img src="img/aquilo.webp" alt="Aquilo"></a><a href="#zenith"><img src="img/zenith.webp" alt="Zenith"></a><a href="#epoch"><img src="img/epoch.webp" alt="Epoch"></a><a href="#frost"><img src="img/frost.webp" alt="Frost"></a><a href="#vigil"><img src="img/vigil.webp" alt="Vigil"></a><a href="#waterfall"><img src="img/waterfall.webp" alt="Waterfall"></a></div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="band">
+  <div class="head">
+    <h2>Projects</h2>
+    <p>Nine apps and games, all free under the <span class="nb">GPL-3.0</span>. Each has its own website, documentation and signed downloads.</p>
+  </div>
+
+  <h3 class="group">Apps</h3>
+  <div class="grid">
+
+    <article class="wide" id="aquilo">
+      <div class="text">
+        <h4>Aquilo</h4>
+        <p>A weather app with painted skies that follow the real sun, moon and wind. It uses open data, and there's no account and no Google Play Services.</p>
+        <p class="inside">The moon is drawn from a real lunar map wrapped on a sphere and lit for tonight's phase, on the phone's CPU, so every device gets the same picture.</p>
+        <p class="tech">Kotlin, Jetpack Compose</p>
+        <p class="links"><a href="https://lionblaze55.github.io/aquilo/">Website</a><a href="https://github.com/lionblaze55/aquilo">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/aquilo.webp" alt="Aquilo's main screen at sunset with the hourly forecast" loading="lazy" width="540" height="1161"><img src="img/aquilo-rain.webp" alt="Aquilo on a rainy night" loading="lazy" width="540" height="1161"></div>
+    </article>
+
+    <article id="vigil">
+      <div class="text">
+        <h4>Vigil</h4>
+        <p>Watch, listen to and talk through your own IP cameras over your home network, with no cloud in between.</p>
+        <p class="inside">It speaks RTSP directly and keeps a loop of motion clips, with the recording logic kept free of Android code so it can be unit-tested.</p>
+        <p class="tech">Kotlin, Jetpack Compose</p>
+        <p class="links"><a href="https://lionblaze55.github.io/vigil/">Website</a><a href="https://github.com/lionblaze55/vigil">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/vigil.webp" alt="Vigil's camera list with two cameras" loading="lazy" width="540" height="1161"></div>
+    </article>
+
+    <article id="redline">
+      <div class="text">
+        <h4>Redline</h4>
+        <p>Live gauges, trouble codes and drive logs from your car, using a cheap Bluetooth or Wi-Fi OBD-II adapter.</p>
+        <p class="inside">It handles every OBD-II protocol, plus J1939 for heavy trucks, and works around the quirks of budget ELM327 clones.</p>
+        <p class="tech">Kotlin, Jetpack Compose</p>
+        <p class="links"><a href="https://lionblaze55.github.io/redline/">Website</a><a href="https://github.com/lionblaze55/redline">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/redline.webp" alt="Redline's dashboard with RPM, speed and boost gauges" loading="lazy" width="533" height="1146"></div>
+    </article>
+
+    <article class="wide" id="epoch">
+      <div class="text">
+        <h4>Epoch</h4>
+        <p>A household budget for Android and the browser that lives in a folder you own. Syncthing keeps your devices in step, so there's no server.</p>
+        <p class="inside">Each device only ever adds lines to its own log file. No two devices write the same log, so there's nothing to merge and everyone sees the same numbers.</p>
+        <p class="tech">Kotlin, Jetpack Compose, JavaScript</p>
+        <p class="links"><a href="https://lionblaze55.github.io/epoch/app/">Open in your browser</a><a href="https://lionblaze55.github.io/epoch/">Website</a><a href="https://github.com/lionblaze55/epoch">Source</a></p>
+      </div>
+      <div class="shots desk"><img src="img/epoch-web.webp" alt="Epoch in a desktop browser showing the month's spending" loading="lazy" width="1400" height="788"><img src="img/epoch.webp" alt="Epoch's insights screen on a phone" loading="lazy" width="540" height="1161"></div>
+    </article>
+
+    <article class="full" id="zenith">
+      <div class="text">
+        <h4>Zenith</h4>
+        <p>Hold your phone up to the night sky and it shows what you're looking at: about 99,000 stars, the planets, the constellations and 1,500 galaxies, clusters and nebulae.</p>
+        <p class="inside">Everything is calculated on the phone, so it works offline. Zoom in on a star and it becomes a sphere generated from that star's temperature, size and type.</p>
+        <p class="tech">Kotlin, Jetpack Compose, OpenGL ES</p>
+        <p class="links"><a href="https://lionblaze55.github.io/zenith/">Website</a><a href="https://github.com/lionblaze55/zenith">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/zenith.webp" alt="Orion selected on Zenith's winter sky" loading="lazy" width="540" height="1161"><img src="img/zenith-milkyway.webp" alt="The Milky Way in Zenith" loading="lazy" width="540" height="1161"><img src="img/zenith-moon.webp" alt="The Moon up close in Zenith" loading="lazy" width="540" height="1161"></div>
+    </article>
+  </div>
+
+  <h3 class="group">Home screens</h3>
+  <div class="grid">
+    <article class="half" id="waterfall">
+      <div class="text">
+        <h4>Waterfall</h4>
+        <p>A one-handed launcher. Your favorites sit in a single list, and everything else is a slide of the thumb along the alphabet.</p>
+        <p class="inside">It has no internet permission at all, and an animation-free mode keeps old phones quick.</p>
+        <p class="tech">Java</p>
+        <p class="links"><a href="https://lionblaze55.github.io/waterfall/">Website</a><a href="https://github.com/lionblaze55/waterfall">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/waterfall.webp" alt="Preview of Waterfall's home screen with a clock and a list of apps" loading="lazy" width="540" height="1146"></div>
+    </article>
+    <article class="half" id="frost">
+      <div class="text">
+        <h4>Frost</h4>
+        <p>A tidy icon grid with a floating dock, folders that zoom open, live blur and springy animation.</p>
+        <p class="inside">Written from scratch with no AndroidX and no WebView, down to its own spring physics.</p>
+        <p class="tech">Kotlin</p>
+        <p class="links"><a href="https://lionblaze55.github.io/frost/">Website</a><a href="https://github.com/lionblaze55/frost">Source</a></p>
+      </div>
+      <div class="shots"><img src="img/frost.webp" alt="Preview of Frost's home screen with a grid of icons and a dock" loading="lazy" width="540" height="1146"></div>
+    </article>
+  </div>
+
+  <h3 class="group">Games</h3>
+  <div class="games">
+    <article id="holotrace">
+      <img src="img/holotrace.webp" alt="A light cycle in Holotrace leaving a wall of light across the arena" loading="lazy" width="1600" height="720">
+      <div class="text">
+        <h4>Holotrace</h4>
+        <p>A light-cycle game with deathmatch, arena rounds, races and two story campaigns. Up to eight people can play online with a room code, or on the same Wi-Fi with no internet.</p>
+        <p class="inside">It has its own OpenGL ES renderer, tuned to hold a steady frame rate on budget phones. Players' phones talk to each other over WebRTC.</p>
+        <p class="tech">Kotlin, OpenGL ES, WebRTC</p>
+        <p class="links"><a href="https://lionblaze55.github.io/holotrace/">Website</a><a href="https://github.com/lionblaze55/holotrace">Source</a></p>
+      </div>
+    </article>
+    <article id="gridlock">
+      <img src="img/gridlock.webp" alt="Driving through downtown at night in Gridlock, seen from above" loading="lazy" width="1280" height="592">
+      <div class="text">
+        <h4>Gridlock: San Varro</h4>
+        <p>A top-down open-world crime game for phones and the browser, with a city, countryside, traffic, police and a marketplace for cars and parts.</p>
+        <p class="inside">The whole game is one HTML file of plain JavaScript, with no engine and no dependencies. The Android app can host a game for friends on the same Wi-Fi.</p>
+        <p class="tech">JavaScript, Android</p>
+        <p class="links"><a href="https://lionblaze55.github.io/gridlock/play/">Play in your browser</a><a href="https://lionblaze55.github.io/gridlock/">Website</a><a href="https://github.com/lionblaze55/gridlock">Source</a></p>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">Linux setups</h3>
+  <ul class="setups">
+    <li><a href="https://github.com/lionblaze55/jnix">jnix</a><p>A NixOS flake that describes the desktops, laptops and TV box I look after.</p></li>
+    <li><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a><p>Custom Fedora Atomic images for the same kind of machines, built and signed on GitHub.</p></li>
+    <li><a href="https://github.com/lionblaze55/dotfiles_desktop">dotfiles</a><p>My Sway desktop config, managed with stow and commented so others can borrow from it.</p></li>
+  </ul>
+</section>
+
+<!-- What each app connects to -->
+<section id="connections" class="band">
+  <div class="head">
+    <h2>What each app connects to</h2>
+    <p>None of them have ads, tracking or accounts. This is everything they go online for, and where your data stays. The source is there if you'd like to check.</p>
+  </div>
+  <table>
+    <thead><tr><th scope="col">App</th><th scope="col">Goes online for</th><th scope="col">Your data</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Waterfall</th><td><b>Nothing.</b> It can't: there's no internet permission</td><td>On your phone, with backups to a folder you pick</td></tr>
+      <tr><th scope="row">Zenith</th><td>Update checks</td><td>On your phone</td></tr>
+      <tr><th scope="row">Epoch</th><td>Update checks</td><td>Plain JSON files in your own folder</td></tr>
+      <tr><th scope="row">Frost</th><td>Update checks</td><td>On your phone, with backups to a folder you pick</td></tr>
+      <tr><th scope="row">Redline</th><td>Update checks</td><td>On your phone</td></tr>
+      <tr><th scope="row">Vigil</th><td>Your own cameras, and update checks</td><td>Clips on your phone</td></tr>
+      <tr><th scope="row">Gridlock</th><td>Wi-Fi games with friends</td><td>Saves on your device</td></tr>
+      <tr><th scope="row">Holotrace</th><td>Online matches, and update checks</td><td>On your phone</td></tr>
+      <tr><th scope="row">Aquilo</th><td>Forecasts, alerts, radar and place names from open services, and update checks</td><td>On your phone</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- How I work: the link between the apps and the day job -->
+<section id="how-i-work" class="band">
+  <div class="head">
+    <h2>How I work</h2>
+    <p>If something runs on your hardware, you should be able to see what it does, change it, and keep using it without asking anyone. I hold my own apps to that, and the same habits shape how I run systems at work.</p>
+  </div>
+  <div class="ways">
+    <div class="cols" aria-hidden="true"><span></span><span>In my projects</span><span>At work</span></div>
+    <article>
+      <h3>Build in the open</h3>
+      <p data-l="In my projects">Every app is <span class="nb">GPL-3.0</span>, with its docs and release builds public. Where I build on other people's work I say so: Waterfall's search comes from KISS Launcher and its icons from Arcticons.</p>
+      <p data-l="At work">I've built automation and monitoring on open tools like Ansible and Prometheus, and set up Debian and CentOS Stream systems for the people I support.</p>
+    </article>
+    <article>
+      <h3>Protect people's data</h3>
+      <p data-l="In my projects">Budgets, camera clips and drive logs stay on the devices of the people they belong to.</p>
+      <p data-l="At work">I've secured Linux systems on classified networks, applied STIGs, and designed for data assurance.</p>
+    </article>
+    <article>
+      <h3>Write it down as code</h3>
+      <p data-l="In my projects">Builds, tests and releases run through GitHub Actions, and my own computers are described in NixOS and Fedora image repos.</p>
+      <p data-l="At work">I've automated updates and configuration with Ansible, and written Python for monitoring, logging and health checks.</p>
+    </article>
+    <article>
+      <h3>Get the most from the hardware</h3>
+      <p data-l="In my projects">Holotrace and Waterfall are tuned for budget phones, and Redline works with the cheapest adapters you can buy.</p>
+      <p data-l="At work">I engineer and manage high-performance computing systems, and I've tuned Linux infrastructure for performance.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Resume -->
+<section id="resume" class="band">
+  <div class="head">
+    <h2>Resume</h2>
+    <p>Systems engineer focused on better system design and operations for customers and internal development teams, with budget-conscious security and encryption that protect user privacy and network health.</p>
+  </div>
+
+  <div class="cv">
+    <div class="jobs">
+      <h3>Experience</h3>
+      <article>
+        <h4>Principal Linux Systems Engineer</h4>
+        <p class="where">Westinghouse Electric Company, Cranberry, PA</p>
+        <p class="when">April 2025 to present</p>
+        <ul>
+          <li>Manage data-center migrations and operations</li>
+          <li>Engineer and manage high-performance computing (HPC) systems</li>
+        </ul>
+      </article>
+      <article>
+        <h4>Linux System Engineer</h4>
+        <p class="where">Curtiss-Wright Electro-Mechanical Division, Cheswick, PA</p>
+        <p class="when">June 2023 to March 2025</p>
+        <ul>
+          <li>Automated system updates and configuration with Ansible across Linux and classified environments</li>
+          <li>Wrote Python scripts for monitoring, logging and system health checks</li>
+          <li>Applied updates and STIGs to stay compliant with government standards</li>
+          <li>Managed and tuned Linux infrastructure for performance and security on classified networks</li>
+          <li>Set up Prometheus monitoring and responded to incidents to keep downtime low</li>
+          <li>Designed and implemented system security and data assurance</li>
+        </ul>
+      </article>
+      <article>
+        <h4>Linux MSP Engineer</h4>
+        <p class="where">All Lines Technology, Cranberry, PA</p>
+        <p class="when">August 2021 to October 2022</p>
+        <ul>
+          <li>Provided Linux support for the MSP engineering and senior architect teams</li>
+        </ul>
+      </article>
+      <article>
+        <h4>Linux Support Analyst</h4>
+        <p class="where">All Lines Technology, Cranberry, PA</p>
+        <p class="when">January 2021 to January 2022</p>
+        <ul>
+          <li>Provided Linux support for the help desk and engineering teams</li>
+          <li>Onboarded Linux clients and worked with them on corporate compliance and remote work</li>
+        </ul>
+      </article>
+      <article>
+        <h4>IT Administrator</h4>
+        <p class="where">Micro Rental Service Corp, Allison Park, PA</p>
+        <p class="when">January 2020 to January 2021</p>
+        <ul>
+          <li>Managed Windows Server 2019, Active Directory, DNS and user file storage</li>
+          <li>Set up RHEL, CentOS Stream and Debian systems, including Linux desktops</li>
+          <li>Worked with VirtualBox, KVM and other hypervisors</li>
+          <li>Gave remote support to third-party customers, and repaired and set up computers and office equipment</li>
+        </ul>
+      </article>
+      <article>
+        <h4>IT Operations Intern</h4>
+        <p class="where">Planalytics Inc, Berwyn, PA</p>
+        <p class="when">January 2018 to December 2018</p>
+        <ul>
+          <li>Repaired servers and personal computers, and fixed bugs on the corporate website</li>
+        </ul>
+      </article>
+    </div>
+
+    <aside>
+      <h3>Skills</h3>
+      <dl>
+        <dt>Linux and Unix</dt><dd>RHEL, CentOS Stream, Debian, NixOS, Fedora Atomic</dd>
+        <dt>Automation</dt><dd>Ansible, bash, Python, git, GitHub Actions</dd>
+        <dt>Virtualization and cloud</dt><dd>VMware, KVM, VirtualBox, AWS</dd>
+        <dt>Monitoring</dt><dd>Prometheus</dd>
+        <dt>Networking and security</dt><dd>pfSense, STIGs</dd>
+        <dt>Storage and backup</dt><dd>TrueNAS, Veritas LTO tape backups</dd>
+        <dt>Identity</dt><dd>Active Directory, DNS</dd>
+        <dt>App development</dt><dd>Kotlin, Java, JavaScript, Jetpack Compose, OpenGL ES</dd>
+      </dl>
+      <h3>Education</h3>
+      <p><b>The Pennsylvania State University</b></p>
+      <p>Bachelor in Information Sciences and Technology, 2022</p>
+      <p>State College, PA</p>
+    </aside>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="band contact">
+  <h2>Contact</h2>
+  <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
+  <ul>
+    <li><a href="https://github.com/lionblaze55">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
+    <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>Joshua Faber</p>
+  <p>This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
+</footer>
+
+</body>
+</html>
