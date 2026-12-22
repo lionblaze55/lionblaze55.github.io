@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ethos - Joshua Faber</title>
-<meta name="claude:search" content="Ethos page of a developer portfolio: why the projects are free software, how people keep their own data, running your own servers, a dot chart of what each project connects to, modest hardware, and credits.">
+<meta name="claude:search" content="Ethos page of a developer portfolio: why the projects are free software, privacy, how people keep their own data, running your own servers, a dot chart of what each project connects to, modest hardware, and credits.">
 <meta name="description" content="What I think software owes the people who use it">
 <meta property="og:title" content="Ethos - Joshua Faber">
 <meta property="og:description" content="What I think software owes the people who use it">
@@ -39,14 +39,29 @@
 
 <section class="idea flip">
   <div>
+    <h2>Privacy</h2>
+    <p>What you do on your own device is your business. My apps have no ads, no analytics and no accounts, so there's nothing to opt out of and nothing for me to lose, sell or hand over.</p>
+    <p>An app should only ask for what it needs. Waterfall works without the internet, so it doesn't ask for permission to use it, and Android won't let it online.</p>
+  </div>
+  <figure><pre>&lt;!-- Typing "5m" in search starts a timer in your clock app. --&gt;
+&lt;uses-permission android:name="com.android.alarm.permission.SET_ALARM" /&gt;
+&lt;!-- Android 15: lets the default launcher show and lock/unlock the Private Space. --&gt;
+&lt;uses-permission android:name="android.permission.ACCESS_HIDDEN_PROFILES" /&gt;
+&lt;!-- Optional, asked for only when "Next calendar event" is switched on. --&gt;
+&lt;uses-permission android:name="android.permission.READ_CALENDAR" /&gt;
+<mark>&lt;!-- Deliberately no INTERNET permission. --&gt;</mark></pre><figcaption>From <a href="https://github.com/lionblaze55/waterfall/blob/main/app/src/main/AndroidManifest.xml">Waterfall's manifest</a></figcaption></figure>
+</section>
+
+<section class="idea">
+  <div>
     <h2>Your data</h2>
-    <p>There are no accounts, because there's nothing of yours on a server of mine. Camera clips, drive logs and settings stay on your phone.</p>
+    <p>Nothing of yours sits on a server of mine. Camera clips, drive logs and settings stay on your phone.</p>
     <p>Epoch is the clearest example. A whole household budget is a few plain files in a folder you choose, and you can open them in any text editor.</p>
   </div>
   <figure class="folder"><p>Budget</p><ul><li>plan-2026-11.json</li><li>plan-2026-12.json</li><li>tx-phone-2026-12.jsonl</li><li>tx-laptop-2026-12.jsonl</li></ul><figcaption>How Epoch names its files, with example devices</figcaption></figure>
 </section>
 
-<section class="idea">
+<section class="idea flip">
   <div>
     <h2>Run it yourself</h2>
     <p>A game shouldn't end because a company switched off its servers. Every copy of counterfoss is also a dedicated server and a master server, so a community can keep it going without me.</p>
