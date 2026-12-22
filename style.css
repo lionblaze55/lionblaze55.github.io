@@ -129,6 +129,10 @@ pre { font: 15px/1.65 var(--code); }
 .trio h3 { font-size: clamp(26px, 2.3vw, 33px); }
 .trio h3 img { width: 50px; }
 .full.small .shots img { aspect-ratio: 16 / 9; }
+/* counterfoss: three launcher pictures in the space of one */
+.art { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; aspect-ratio: 16 / 9; background: #000; }
+.full.small .art img { height: 100%; aspect-ratio: auto; }
+.art img:first-child { grid-row: span 2; }
 .half { grid-template-columns: 1fr; grid-template-rows: auto 440px; }
 .half .text { justify-content: flex-start; padding-bottom: 12px; }
 .half .shots img:nth-child(1) { left: calc(50% - 215px); top: 28px; z-index: 1; width: 225px; }
