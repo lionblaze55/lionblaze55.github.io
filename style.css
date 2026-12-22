@@ -122,10 +122,9 @@ pre { font: 15px/1.65 var(--code); }
 .desk .shots img:nth-child(1) { left: 0; top: 70px; width: 980px; max-width: none; border-radius: 14px; }
 .desk .shots img:nth-child(2) { left: auto; right: 44px; top: 130px; width: 236px; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.trio { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .trio .show { grid-template-rows: auto 1fr; }
 .trio .show .text { padding: 28px; justify-content: flex-start; }
-.trio h3 { min-height: 2.2em; }
 .trio h3 { font-size: clamp(26px, 2.3vw, 33px); }
 .trio h3 img { width: 50px; }
 .full.small .shots img { aspect-ratio: 16 / 9; }
@@ -146,6 +145,8 @@ pre { font: 15px/1.65 var(--code); }
 .phones .text p:not(.big) { font-size: 16px; }
 .phones .half .shots img:nth-child(1) { left: 10px; top: 44px; width: 190px; z-index: 0; }
 .phones .half .shots img:nth-child(2) { left: 84px; top: 90px; width: 190px; z-index: 1; }
+
+#crownfall { --bg: #2c2048; }
 
 /* Games: the picture on top, words below */
 .full { grid-template-columns: 1fr; min-height: 0; }
@@ -254,7 +255,6 @@ td.on::before { width: 26px; height: 26px; background: #fff; }
   .desk .shots img:nth-child(2) { left: auto !important; right: 24px; width: 200px; }
 }
 @media (max-width: 860px) {
-  .trio h3 { min-height: 0; }
   .intro, .head, .idea, .sheet, .pair, .trio, .run { grid-template-columns: minmax(0, 1fr); }
   .idea.flip > div { order: 0; }
   .area { grid-column: 1 / -1 !important; min-height: 320px; }
