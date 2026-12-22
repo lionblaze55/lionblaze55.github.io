@@ -87,7 +87,7 @@ footer li a { display: inline-block; padding-block: 9px; }
 .a-ethos p { font-size: clamp(20px, 2vw, 26px); line-height: 1.3; font-weight: 500; max-width: none; }
 .bars { height: 150px; position: relative; }
 .bars i { position: absolute; height: 14px; border-radius: 4px; background: #555; }
-.bars i:nth-child(1) { top: 135px } .bars i:nth-child(2) { top: 108px } .bars i:nth-child(3) { top: 81px } .bars i:nth-child(4) { top: 54px } .bars i:nth-child(5) { top: 27px } .bars i:nth-child(6) { top: 0; background: #fff }
+.bars i:nth-child(1) { top: 128px } .bars i:nth-child(2) { top: 96px } .bars i:nth-child(3) { top: 64px } .bars i:nth-child(4) { top: 32px } .bars i:nth-child(5) { top: 0; background: #fff }
 .a-linux { background: #161616; box-shadow: inset 0 0 0 2px #33b1ff; }
 pre { font: 15px/1.65 var(--code); }
 .a-linux b, .sway pre b { color: #ee5396; font-weight: 600; }
