@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux - Joshua Faber</title>
-<meta name="claude:search" content="Linux page of a developer portfolio: a tiled desktop drawn in the colors of his own setup, the Fedora Atomic, NixOS and Debian repos that build his computers, and his Sway dotfiles.">
-<meta name="description" content="How I set up my own Linux computers">
+<meta name="claude:search" content="Linux page of a developer portfolio: a tiled desktop drawn in the colors of his own setup, the Fedora Atomic, NixOS and Debian repos that build his computers, his Sway dotfiles, and how to host a game server with Docker.">
+<meta name="description" content="My Linux computers and servers">
 <meta property="og:title" content="Linux - Joshua Faber">
-<meta property="og:description" content="How I set up my own Linux computers">
+<meta property="og:description" content="My Linux computers and servers">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -16,13 +16,13 @@
 
 <header class="bar">
   <a class="me" href="index.html">Joshua Faber</a>
-  <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="ethos.html">Ethos</a><a href="linux.html" aria-current="page">Linux</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Pages"><a href="linux.html" aria-current="page">Linux</a><a href="projects.html">Projects</a><a href="ethos.html">Ethos</a><a href="work.html">Work</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main>
 <section class="top">
   <h1>Linux</h1>
-  <p class="lead">I keep my own computers in git, so a fresh install is a few commands away. Everything here is public if you want to borrow from it.</p>
+  <p class="lead">I run free systems on my own machines and keep them in git, so a fresh install is a few commands away. It's all public if you want to borrow from it.</p>
 </section>
 
 <section class="sway" aria-label="Sway desktop config">
@@ -52,6 +52,25 @@
     <article><p class="when">Mid 2026</p><h3>Debian</h3><p>Package lists for each machine, and an Ansible playbook that turns a minimal install into a full Sway desktop.</p><p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p></article>
   </div>
 </section>
+
+<section class="servers" id="servers">
+  <div class="head"><h2>Servers</h2><p>I host a counterfoss server for games with friends. You can run one too, on anything from a spare PC to a small cloud machine.</p></div>
+  <div class="run">
+    <pre><b>$</b> docker build -t counterfoss-server .
+<b>$</b> docker run -d \
+    -p 27500:27500/udp \
+    -p 27501:27501/udp \
+    -v $PWD/data:/opt/counterfoss/data \
+    counterfoss-server</pre>
+    <ul>
+      <li><b>Docker or systemd</b>The Linux package has a Dockerfile and a service file.</li>
+      <li><b>One config file</b>Settings live in server.json, and environment variables can override them.</li>
+      <li><b>Found by players</b>Servers show up on your own network by themselves, and on the internet through a master server you can also host.</li>
+      <li><b>Tested on every push</b>The test suites are set up to run on Forgejo.</li>
+    </ul>
+  </div>
+  <p class="links"><a href="https://gitlab.com/lionblaze55/counterfoss/-/blob/master/SERVER.md">Server guide</a><a href="https://gitlab.com/lionblaze55/counterfoss">Source on GitLab</a></p>
+</section>
 </main>
 
 <footer id="contact">
@@ -59,6 +78,7 @@
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
     <li><a href="https://github.com/lionblaze55">GitHub</a></li>
+    <li><a href="https://gitlab.com/lionblaze55">GitLab</a></li>
     <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
     <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>

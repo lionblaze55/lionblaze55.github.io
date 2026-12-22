@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ethos - Joshua Faber</title>
-<meta name="claude:search" content="Ethos page of a developer portfolio: why the apps are open source, how people keep their own data, a dot chart of exactly what each app connects to, support for older phones, and credits.">
+<meta name="claude:search" content="Ethos page of a developer portfolio: why the projects are free software, how people keep their own data, running your own servers, a dot chart of what each project connects to, modest hardware, and credits.">
 <meta name="description" content="What I think software owes the people who use it">
 <meta property="og:title" content="Ethos - Joshua Faber">
 <meta property="og:description" content="What I think software owes the people who use it">
@@ -16,7 +16,7 @@
 
 <header class="bar">
   <a class="me" href="index.html">Joshua Faber</a>
-  <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="ethos.html" aria-current="page">Ethos</a><a href="linux.html">Linux</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Pages"><a href="linux.html">Linux</a><a href="projects.html">Projects</a><a href="ethos.html" aria-current="page">Ethos</a><a href="work.html">Work</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main>
@@ -28,16 +28,13 @@
 <section class="idea">
   <div>
     <h2>Open source</h2>
-    <p>Every app is <span class="nb">GPL-3.0</span>. You can read it, change it, share it and build your own version, and anyone who passes on a modified copy has to offer the same.</p>
-    <p>Reading only helps if the code makes sense, so each project comes with comments, a wiki and notes on how it's put together.</p>
+    <p>Everything I release is <span class="nb">GPL-3.0</span>. You can read it, change it, share it and build your own version, and anyone who passes on a modified copy has to offer the same.</p>
+    <p>Reading only helps if the code makes sense, so each project comes with comments, documentation and notes on how it's put together.</p>
   </div>
-  <figure><pre>&lt;!-- Typing "5m" in search starts a timer in your clock app. --&gt;
-&lt;uses-permission android:name="com.android.alarm.permission.SET_ALARM" /&gt;
-&lt;!-- Android 15: lets the default launcher show and lock/unlock the Private Space. --&gt;
-&lt;uses-permission android:name="android.permission.ACCESS_HIDDEN_PROFILES" /&gt;
-&lt;!-- Optional, asked for only when "Next calendar event" is switched on. --&gt;
-&lt;uses-permission android:name="android.permission.READ_CALENDAR" /&gt;
-<mark>&lt;!-- Deliberately no INTERNET permission. --&gt;</mark></pre><figcaption>From <a href="https://github.com/lionblaze55/waterfall/blob/main/app/src/main/AndroidManifest.xml">Waterfall's manifest</a></figcaption></figure>
+  <figure><pre><b>$</b> git clone https://gitlab.com/lionblaze55/counterfoss.git
+<b>$</b> cd counterfoss
+<b>$</b> godot --headless --path . --import
+<b>$</b> godot --path .</pre><figcaption>Playing <a href="https://gitlab.com/lionblaze55/counterfoss">counterfoss</a> from source. There's nothing to compile</figcaption></figure>
 </section>
 
 <section class="idea flip">
@@ -49,26 +46,42 @@
   <figure class="folder"><p>Budget</p><ul><li>plan-2026-11.json</li><li>plan-2026-12.json</li><li>tx-phone-2026-12.jsonl</li><li>tx-laptop-2026-12.jsonl</li></ul><figcaption>How Epoch names its files, with example devices</figcaption></figure>
 </section>
 
+<section class="idea">
+  <div>
+    <h2>Run it yourself</h2>
+    <p>A game shouldn't end because a company switched off its servers. Every copy of counterfoss is also a dedicated server and a master server, so a community can keep it going without me.</p>
+    <p>It's one folder and one config file, and it runs on a spare PC, in Docker or under systemd.</p>
+  </div>
+  <figure><pre>{
+  "server": { "name": "My counterfoss server",
+              "port": 27500,
+              "public": true },
+  "match":  { "map": "kiln",
+              "mode": "casual",
+              "team_size": 5 }
+}</pre><figcaption>A small server.json. Anything left out keeps its default</figcaption></figure>
+</section>
+
 <section class="matrix">
-  <div class="head"><h2>What each app connects to</h2><p>None of them have ads or tracking. This is everything they go online for, and the source is there if you'd like to check.</p></div>
+  <div class="head"><h2>What everything connects to</h2><p>No ads and no tracking. This is everything my projects go online for, and the source is there if you'd like to check.</p></div>
   <table>
-    <thead><tr><th scope="col">App</th><th scope="col">Update checks</th><th scope="col">Your own network</th><th scope="col">Other players</th><th scope="col">Open weather data</th></tr></thead>
-    <tbody><tr><th scope="row"><img src="img/icon-waterfall.webp" alt="" width="192" height="192">Waterfall</th><td colspan="4" class="none">Nothing. It has no internet permission</td></tr><tr><th scope="row"><img src="img/icon-zenith.webp" alt="" width="192" height="192">Zenith</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-epoch.webp" alt="" width="192" height="192">Epoch</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-frost.webp" alt="" width="192" height="192">Frost</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-redline.webp" alt="" width="192" height="192">Redline</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-vigil.webp" alt="" width="192" height="192">Vigil</th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-gridlock.webp" alt="" width="192" height="192">Gridlock</th><td class=""><span>No</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-holotrace.webp" alt="" width="192" height="192">Holotrace</th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-aquilo.webp" alt="" width="192" height="192">Aquilo</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class="on"><span>Yes</span></td></tr></tbody>
+    <thead><tr><th scope="col">Project</th><th scope="col">Update checks</th><th scope="col">Your own network</th><th scope="col">Other players</th><th scope="col">Open weather data</th></tr></thead>
+    <tbody><tr><th scope="row"><img src="img/icon-waterfall.webp" alt="" width="192" height="192">Waterfall</th><td colspan="4" class="none">Nothing. It has no internet permission</td></tr><tr><th scope="row"><img src="img/icon-counterfoss.webp" alt="" width="192" height="192">counterfoss</th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-zenith.webp" alt="" width="192" height="192">Zenith</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-epoch.webp" alt="" width="192" height="192">Epoch</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-frost.webp" alt="" width="192" height="192">Frost</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-redline.webp" alt="" width="192" height="192">Redline</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-vigil.webp" alt="" width="192" height="192">Vigil</th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-gridlock.webp" alt="" width="192" height="192">Gridlock</th><td class=""><span>No</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-holotrace.webp" alt="" width="192" height="192">Holotrace</th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class=""><span>No</span></td></tr><tr><th scope="row"><img src="img/icon-aquilo.webp" alt="" width="192" height="192">Aquilo</th><td class="on"><span>Yes</span></td><td class=""><span>No</span></td><td class=""><span>No</span></td><td class="on"><span>Yes</span></td></tr></tbody>
   </table>
 </section>
 
 <section class="idea">
   <div>
-    <h2>Older phones</h2>
-    <p>A phone that still works shouldn't need replacing to run a launcher or a game. Waterfall turns off its own animations on low-memory phones, and Holotrace is tuned for budget ones.</p>
-    <p>Redline and Gridlock run on Android 7, from 2016. Everything else runs on Android 8, from 2017.</p>
+    <h2>Modest hardware</h2>
+    <p>Free software should run on what you already have. A counterfoss server doesn't need a graphics card, and a five-a-side match with bots fits on one processor core.</p>
+    <p>On phones, Waterfall turns off its own animations when memory is low, and Holotrace is tuned for budget models.</p>
   </div>
-  <figure class="years-back"><p><b>7</b><span>Android 7<br>2016</span></p><p><b>8</b><span>Android 8<br>2017</span></p></figure>
+  <figure class="years-back"><p><b>1</b><span>CPU core for a counterfoss server</span></p><p><b>0</b><span>graphics cards</span></p></figure>
 </section>
 
 <section class="credits">
-  <div class="head"><h2>Credits</h2><p>These apps are built on other people's open work. Each project lists its sources and licenses in full.</p></div>
-  <dl><div><dt>Waterfall</dt><dd>Search code from KISS Launcher, weather from Fokus Launcher, and the Arcticons icon set</dd></div><div><dt>Zenith</dt><dd>Stellarium, d3-celestial and the HYG star database, Axel Mellinger's Milky Way panorama, Johan Meuris' constellation drawings and NASA maps</dd></div><div><dt>Aquilo</dt><dd>Forecasts from Open-Meteo and a lunar map from Solar System Scope</dd></div><div><dt>Epoch</dt><dd>Sync between devices by Syncthing</dd></div></dl>
+  <div class="head"><h2>Credits</h2><p>All of this is built on other people's open work. Each project lists its sources and licenses in full.</p></div>
+  <dl><div><dt>counterfoss</dt><dd>The Godot engine and Jolt Physics, with sound recordings shared under CC0 and CC BY</dd></div><div><dt>Waterfall</dt><dd>Search code from KISS Launcher, weather from Fokus Launcher, and the Arcticons icon set</dd></div><div><dt>Zenith</dt><dd>Stellarium, d3-celestial and the HYG star database, Axel Mellinger's Milky Way panorama, Johan Meuris' constellation drawings and NASA maps</dd></div><div><dt>Aquilo</dt><dd>Forecasts from Open-Meteo and a lunar map from Solar System Scope</dd></div><div><dt>Epoch</dt><dd>Sync between devices by Syncthing</dd></div></dl>
 </section>
 </main>
 
@@ -77,6 +90,7 @@
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
     <li><a href="https://github.com/lionblaze55">GitHub</a></li>
+    <li><a href="https://gitlab.com/lionblaze55">GitLab</a></li>
     <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
     <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
