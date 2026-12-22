@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux - Joshua Faber</title>
+<meta name="claude:search" content="Linux page of a developer portfolio: a tiled desktop drawn in the colors of his own setup, the Fedora Atomic, NixOS and Debian repos that build his computers, and his Sway dotfiles.">
+<meta name="description" content="How I set up my own Linux computers">
+<meta property="og:title" content="Linux - Joshua Faber">
+<meta property="og:description" content="How I set up my own Linux computers">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="linux">
+
+<header class="bar">
+  <a class="me" href="index.html">Joshua Faber</a>
+  <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="ethos.html">Ethos</a><a href="linux.html" aria-current="page">Linux</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="top">
+  <h1>Linux</h1>
+  <p class="lead">I keep my own computers in git, so a fresh install is a few commands away. Everything here is public if you want to borrow from it.</p>
+</section>
+
+<section class="sway" aria-label="Sway desktop config">
+  <div class="tile t1"><h2>Sway desktop</h2>
+    <pre><b>set</b> $mod Mod4
+<b>set</b> $left h
+<b>set</b> $down j
+<b>set</b> $up k
+<b>set</b> $right l
+<b>set</b> $term foot
+<b>set</b> $menu fuzzel
+<b>set</b> $file thunar
+
+<b>bindsym</b> $mod+Return <i>exec $term</i>
+<b>bindsym</b> $mod+d <i>exec $menu</i>
+<b>bindsym</b> $mod+Shift+q <i>kill</i></pre></div>
+  <div class="tile t2"><h3>What's on it</h3><dl><dt>Bar</dt><dd>Waybar</dd><dt>Terminal</dt><dd>foot</dd><dt>Launcher</dt><dd>fuzzel</dd><dt>Files</dt><dd>Thunar</dd><dt>Notifications</dt><dd>swaync</dd><dt>Sound</dt><dd>PipeWire</dd></dl></div>
+  <div class="tile t3"><h3>Colors</h3><ul><li style="background:#161616">161616</li><li style="background:#262626">262626</li><li style="background:#525252">525252</li><li style="background:#33b1ff;color:#000">33b1ff</li><li style="background:#ee5396;color:#000">ee5396</li></ul></div>
+  <div class="tile t4"><p>My dotfiles are managed with stow, kept in a Syncthing folder and commented so others can follow them.</p><p class="links"><a href="https://github.com/lionblaze55/dotfiles_desktop">Desktop dotfiles</a><a href="https://github.com/lionblaze55/dotfiles_laptop">Laptop dotfiles</a></p></div>
+</section>
+
+<section class="systems">
+  <div class="head"><h2>Systems</h2><p>I've built the same set of machines three different ways. Each repo describes desktops, laptops or a TV box from start to finish.</p></div>
+  <div class="three">
+    <article><p class="when">2025</p><h3>Fedora Atomic</h3><p>Custom images built with BlueBuild on top of Fedora's Sway and Kinoite desktops. GitHub Actions builds and signs them, and each computer updates by switching to the new image.</p><p class="links"><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a></p></article>
+    <article><p class="when">Early 2026</p><h3>NixOS</h3><p>One flake for five computers, with shared modules for workstations, servers and the TV. A rebuild brings any of them to the state in the repo.</p><p class="links"><a href="https://github.com/lionblaze55/jnix">jnix</a></p></article>
+    <article><p class="when">Mid 2026</p><h3>Debian</h3><p>Package lists for each machine, and an Ansible playbook that turns a minimal install into a full Sway desktop.</p><p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p></article>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
+  <ul>
+    <li><a href="https://github.com/lionblaze55">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
+    <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
+  </ul>
+  <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
+</footer>
+
+</body>
+</html>
