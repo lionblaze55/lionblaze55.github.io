@@ -1,23 +1,28 @@
 # Joshua Faber's website
 
-The source for https://lionblaze55.github.io/. Plain HTML and CSS, no scripts. There's no build step: edit a file, refresh the page.
+The source for https://joshfaber.com/. Plain HTML and CSS, no scripts. There's no build step: edit a file, refresh the page.
 
 - `index.html`: the front page
-- `projects.html`, `work.html`, `ethos.html`, `linux.html`: one page per tab
+- `projects.html`, `work.html`, `linux.html`, `ethos.html`: one page per tab
+- `404.html`: shown for an address that doesn't exist
 - `style.css`: colors and type at the top, then one block per page
 - `img/`: screenshots. Replace a file and keep its name to update one
 - `fonts/`: Mona Sans, under the license beside it
+- `CNAME`: tells GitHub Pages to serve the site at joshfaber.com
 
 ## Publishing
 
 Push to `main` and GitHub Pages updates the site a minute or so later. If it doesn't, check that
 Settings > Pages is set to deploy from the `main` branch, root folder.
 
+After changing `style.css`, raise the number in `style.css?v=` at the top of each page, so browsers fetch the new one
+right away.
+
 ## Adding a project
 
 Copy an `<article>` in `projects.html` and change the text, links and images. Its background color is set by its
-id under "Projects" in `style.css`. Then add its icon to the row at the top of that page, and a row to the
-"What each app connects to" table in `ethos.html`.
+id under "Projects" in `style.css`. Then add its icon to the row at the top of that page and to the Projects panel
+in `index.html`, and a row to the "What each project connects to" table in `ethos.html`.
 
 ## Adding a tab
 
@@ -26,4 +31,5 @@ each file, so a change to either goes in all of them.
 
 ## Printing
 
-`work.html` prints as a black-on-white resume.
+`work.html` prints as a one-page, black-on-white resume with the contact details on top. The print rules are at the
+end of `style.css`.

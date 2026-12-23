@@ -4,52 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux - Joshua Faber</title>
-<meta name="claude:search" content="Linux page of a developer portfolio: a tiled desktop drawn in the colors of his own setup, the Fedora Atomic, NixOS and Debian repos that build his computers, his Sway dotfiles, and how to host a game server with Docker.">
+<meta name="claude:search" content="Linux page of a developer portfolio: a tiled desktop drawn in the colors of his own setup, his Sway dotfiles, the Fedora Atomic, NixOS and Debian repos that build his computers, and how to host a game server with Docker.">
 <meta name="description" content="My Linux computers and servers">
+<link rel="canonical" href="https://joshfaber.com/linux.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshfaber.com/linux.html">
 <meta property="og:title" content="Linux - Joshua Faber">
 <meta property="og:description" content="My Linux computers and servers">
+<meta property="og:image" content="https://joshfaber.com/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
-<body class="linux">
+<body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="me" href="index.html">Joshua Faber</a>
   <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="linux.html" aria-current="page">Linux</a><a href="ethos.html">Ethos</a><a href="#contact">Contact</a></nav>
 </header>
 
-<main>
+<main id="main">
 <section class="top">
   <h1>Linux</h1>
   <p class="lead">I run free systems on my own machines and keep them in git, so a fresh install is a few commands away. It's all public if you want to borrow from it.</p>
 </section>
 
-<section class="sway" aria-label="Sway desktop config">
+<section class="sway" aria-label="Sway desktop">
   <div class="tile t1"><h2>Sway desktop</h2>
     <pre><b>set</b> $mod Mod4
 <b>set</b> $left h
 <b>set</b> $down j
 <b>set</b> $up k
 <b>set</b> $right l
-<b>set</b> $term foot
-<b>set</b> $menu fuzzel
-<b>set</b> $file thunar
+<b>set</b> $term foot    <span># Terminal</span>
+<b>set</b> $menu fuzzel  <span># Launcher</span>
+<b>set</b> $file thunar  <span># File Manager</span>
 
 <b>bindsym</b> $mod+Return <i>exec $term</i>
 <b>bindsym</b> $mod+d <i>exec $menu</i>
 <b>bindsym</b> $mod+Shift+q <i>kill</i></pre></div>
-  <div class="tile t2"><h3>What's on it</h3><dl><dt>Bar</dt><dd>Waybar</dd><dt>Terminal</dt><dd>foot</dd><dt>Launcher</dt><dd>fuzzel</dd><dt>Files</dt><dd>Thunar</dd><dt>Notifications</dt><dd>swaync</dd><dt>Sound</dt><dd>PipeWire</dd></dl></div>
+  <div class="tile t2"><h3>Around it</h3><dl><dt>Bar</dt><dd>Waybar</dd><dt>Notifications</dt><dd>swaync</dd><dt>Sound</dt><dd>PipeWire</dd><dt>Screenshots</dt><dd>grimshot</dd><dt>Wallpaper</dt><dd>swaybg</dd><dt>Idle</dt><dd>swayidle</dd></dl></div>
   <div class="tile t3"><h3>Colors</h3><ul><li style="background:#161616">161616</li><li style="background:#262626">262626</li><li style="background:#525252">525252</li><li style="background:#33b1ff;color:#000">33b1ff</li><li style="background:#ee5396;color:#000">ee5396</li></ul></div>
   <div class="tile t4"><p>My dotfiles are managed with stow, kept in a Syncthing folder and commented so others can follow them.</p><p class="links"><a href="https://github.com/lionblaze55/dotfiles_desktop">Desktop dotfiles</a><a href="https://github.com/lionblaze55/dotfiles_laptop">Laptop dotfiles</a></p></div>
 </section>
 
-<section class="systems">
+<section class="systems" id="systems">
   <div class="head"><h2>Systems</h2><p>I've built the same set of machines three different ways. Each repo describes desktops, laptops or a TV box from start to finish.</p></div>
   <div class="three">
-    <article><p class="when">2025</p><h3>Fedora Atomic</h3><p>Custom images built with BlueBuild on top of Fedora's Sway and Kinoite desktops. GitHub Actions builds and signs them, and each computer updates by switching to the new image.</p><p class="links"><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a></p></article>
-    <article><p class="when">Early 2026</p><h3>NixOS</h3><p>One flake for five computers, with shared modules for workstations, servers and the TV. A rebuild brings any of them to the state in the repo.</p><p class="links"><a href="https://github.com/lionblaze55/jnix">jnix</a></p></article>
-    <article><p class="when">Mid 2026</p><h3>Debian</h3><p>Package lists for each machine, and an Ansible playbook that turns a minimal install into a full Sway desktop.</p><p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p></article>
+    <article><p class="year">2025</p><h3>Fedora Atomic</h3><p>Custom images built with BlueBuild on top of Fedora's Sway and Kinoite desktops. GitHub Actions builds and signs them, and each computer updates by switching to the new image.</p><p class="links"><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a></p></article>
+    <article><p class="year">Early 2026</p><h3>NixOS</h3><p>One flake for five computers, with shared modules for workstations, servers and the TV. A rebuild brings any of them to the state in the repo.</p><p class="links"><a href="https://github.com/lionblaze55/jnix">jnix</a></p></article>
+    <article><p class="year">Mid 2026</p><h3>Debian</h3><p>Package lists for each machine, and an Ansible playbook that turns a minimal install into a full Sway desktop.</p><p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p></article>
   </div>
 </section>
 
@@ -77,10 +84,11 @@
   <h2>Contact</h2>
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
-    <li><a href="https://github.com/lionblaze55">GitHub</a></li>
-    <li><a href="https://gitlab.com/lionblaze55">GitLab</a></li>
-    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
-    <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
+    <li class="url"><a href="https://joshfaber.com/">joshfaber.com</a></li>
+    <li><a href="https://github.com/lionblaze55"><span class="label">GitHub</span><span class="url">github.com/lionblaze55</span></a></li>
+    <li><a href="https://gitlab.com/lionblaze55"><span class="label">GitLab</span><span class="url">gitlab.com/lionblaze55</span></a></li>
+    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
+    <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
   <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
 </footer>

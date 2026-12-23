@@ -4,37 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joshua Faber</title>
-<meta name="claude:search" content="Dark personal site for Joshua Faber, a Linux systems engineer who builds free software. The front page has a large name, and four panels leading to pages on Linux, projects, ethos and work. A developer portfolio.">
+<meta name="claude:search" content="Dark personal site for Joshua Faber, a Linux systems engineer who builds free software. The front page has a large name and four panels that lead to his projects, resume, Linux setup and ethos. A developer portfolio.">
 <meta name="description" content="Linux systems engineer and free software developer">
+<link rel="canonical" href="https://joshfaber.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshfaber.com/">
 <meta property="og:title" content="Joshua Faber">
 <meta property="og:description" content="Linux systems engineer and free software developer">
+<meta property="og:image" content="https://joshfaber.com/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
-<body class="home">
+<body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="me" href="index.html" aria-current="page">Joshua Faber</a>
   <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="linux.html">Linux</a><a href="ethos.html">Ethos</a><a href="#contact">Contact</a></nav>
 </header>
 
-<main>
+<main id="main">
 <section class="hero">
   <h1>Joshua Faber</h1>
   <div class="intro">
     <p class="lead">Linux systems engineer and free software developer</p>
-    <div>
-      <p>I run Linux systems for a living, and at home too. I build games, servers and apps that you can host yourself, take apart and share, all under the <span class="nb">GPL-3.0</span>.</p>
-      <p class="links"><a class="button" href="projects.html">Projects</a><a href="work.html">Resume</a><a href="https://gitlab.com/lionblaze55">GitLab</a><a href="https://github.com/lionblaze55">GitHub</a><a href="mailto:jmf1@pm.me">Email</a></p>
-    </div>
+    <p>I run Linux systems for a living, and at home too. I build games, servers and apps that you can host yourself, take apart and share.</p>
   </div>
 </section>
 
 <section class="areas">
   <a class="area a-projects" href="projects.html">
     <img src="img/holotrace.webp" alt="">
-    <div><h2>Projects</h2><p>A budget that syncs without a cloud, four games and a set of free phone apps.</p></div>
+    <p class="icons" aria-hidden="true"><img src="img/icon-epoch.webp" alt="" width="192" height="192"><img src="img/icon-holotrace.webp" alt="" width="192" height="192"><img src="img/icon-crownfall.webp" alt="" width="192" height="192"><img src="img/icon-gridlock.webp" alt="" width="192" height="192"><img src="img/icon-counterfoss.webp" alt="" width="192" height="192"><img src="img/icon-aquilo.webp" alt="" width="192" height="192"><img src="img/icon-zenith.webp" alt="" width="192" height="192"><img src="img/icon-redline.webp" alt="" width="192" height="192"><img src="img/icon-vigil.webp" alt="" width="192" height="192"><img src="img/icon-waterfall.webp" alt="" width="192" height="192"><img src="img/icon-frost.webp" alt="" width="192" height="192"></p>
+    <div><h2>Projects</h2><p>A budget that syncs without a cloud, four games and six phone apps.</p></div>
   </a>
   <a class="area a-work" href="work.html">
     <div class="bars" aria-hidden="true"><i style="left:0;width:11.1%"></i><i style="left:22.2%;width:22.2%"></i><i style="left:33.3%;width:22.2%"></i><i style="left:55.6%;width:33.3%"></i><i style="left:77.8%;width:22.2%"></i></div>
@@ -48,7 +53,7 @@
     <div><h2>Linux</h2><p>My computers and servers, from the system image to the desktop: Debian, NixOS, Fedora Atomic and Sway.</p></div>
   </a>
   <a class="area a-ethos" href="ethos.html">
-    <div><h2>Ethos</h2><p>If something runs on your hardware, you should be able to see what it does, change it, and keep using it without asking anyone.</p></div>
+    <div><h2>Ethos</h2><p>What I think software owes the people who use it: open source, privacy, their own data, and servers they can run themselves.</p></div>
   </a>
 </section>
 </main>
@@ -57,10 +62,11 @@
   <h2>Contact</h2>
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
-    <li><a href="https://github.com/lionblaze55">GitHub</a></li>
-    <li><a href="https://gitlab.com/lionblaze55">GitLab</a></li>
-    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
-    <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
+    <li class="url"><a href="https://joshfaber.com/">joshfaber.com</a></li>
+    <li><a href="https://github.com/lionblaze55"><span class="label">GitHub</span><span class="url">github.com/lionblaze55</span></a></li>
+    <li><a href="https://gitlab.com/lionblaze55"><span class="label">GitLab</span><span class="url">gitlab.com/lionblaze55</span></a></li>
+    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
+    <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
   <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
 </footer>

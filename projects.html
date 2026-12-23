@@ -4,22 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects - Joshua Faber</title>
-<meta name="claude:search" content="Projects page of a dark developer portfolio, with a household budget, four games and six phone apps. Each has pictures, how it is built, and links to its source.">
+<meta name="claude:search" content="Projects page of a dark developer portfolio, with a household budget, four games and six phone apps. Each has pictures, how it is built, and links to its website and source.">
 <meta name="description" content="Free software by Joshua Faber: a household budget, games and phone apps">
+<link rel="canonical" href="https://joshfaber.com/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshfaber.com/projects.html">
 <meta property="og:title" content="Projects - Joshua Faber">
 <meta property="og:description" content="Free software by Joshua Faber: a household budget, games and phone apps">
+<meta property="og:image" content="https://joshfaber.com/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
-<body class="projects">
+<body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="me" href="index.html">Joshua Faber</a>
   <nav aria-label="Pages"><a href="projects.html" aria-current="page">Projects</a><a href="work.html">Work</a><a href="linux.html">Linux</a><a href="ethos.html">Ethos</a><a href="#contact">Contact</a></nav>
 </header>
 
-<main>
+<main id="main">
 <section class="top">
   <h1>Projects</h1>
   <p class="lead">Eleven projects, all free software under the <span class="nb">GPL-3.0</span>. Each has its own documentation and downloads.</p>
@@ -28,56 +35,56 @@
 
 <section class="group">
 
-  <article class="show desk" id="epoch">
+  <article class="show lead-project" id="epoch">
     <div class="text">
       <h3><img src="img/icon-epoch.webp" alt="" width="192" height="192">Epoch</h3>
       <p class="big">A household budget that lives in a folder you own, in your browser and on your phone.</p>
       <p>Syncthing keeps your devices in step, so there's no server. Each device only ever adds lines to its own log file, which means there's nothing to merge and everyone sees the same numbers.</p>
       <p class="tech">Kotlin, Jetpack Compose, JavaScript</p>
-      <p class="links"><a href="https://lionblaze55.github.io/epoch/app/">Open in your browser</a><a href="https://lionblaze55.github.io/epoch/">Website</a><a href="https://github.com/lionblaze55/epoch">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/epoch/app/">Open in your browser</a><a href="https://joshfaber.com/epoch/">Website</a><a href="https://github.com/lionblaze55/epoch">Source</a></p>
     </div>
-    <div class="shots"><img src="img/epoch-web.webp" alt="Epoch in a desktop browser" loading="lazy"><img src="img/epoch.webp" alt="Epoch on a phone" loading="lazy"></div>
+    <div class="shots"><img src="img/epoch-web.webp" alt="Epoch in a desktop browser" class="window"><img src="img/epoch.webp" alt="Epoch on a phone" class="phone"></div>
   </article>
 </section>
 
 <section class="group">
   <h2>Games</h2>
-  <div class="trio">
+  <div class="grid">
 
-  <article class="show full small" id="holotrace">
+  <article class="show game" id="holotrace">
     <div class="text">
       <h3><img src="img/icon-holotrace.webp" alt="" width="192" height="192">Holotrace</h3>
       <p class="big">A light-cycle game for Linux and Android, with deathmatch, arena rounds, races and two story campaigns.</p>
       <p>Up to eight people can play online with a room code, or on the same Wi-Fi with no internet, and phones and computers can play together. The Linux version is an early one.</p>
       <p class="tech">Kotlin, OpenGL ES, WebRTC</p>
-      <p class="links"><a href="https://lionblaze55.github.io/holotrace/">Website</a><a href="https://github.com/lionblaze55/holotrace">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/holotrace/">Website</a><a href="https://github.com/lionblaze55/holotrace">Source</a></p>
     </div>
     <div class="shots"><img src="img/holotrace.webp" alt="A light cycle in Holotrace leaving a wall of light behind it" loading="lazy"></div>
   </article>
 
-  <article class="show full small" id="crownfall">
+  <article class="show game" id="crownfall">
     <div class="text">
       <h3><img src="img/icon-crownfall.webp" alt="" width="192" height="192">Crownfall</h3>
       <p class="big">A lane battler. Play cards to send troops over two bridges and knock down the other side's towers.</p>
       <p>There are 34 cards, a 30-stage campaign, and battles with friends by room code or on the same Wi-Fi. Every model, song and sound is made by code, so the whole app is about a quarter of a megabyte.</p>
       <p class="tech">JavaScript, Kotlin</p>
-      <p class="links"><a href="https://lionblaze55.github.io/crownfall/play/">Play in your browser</a><a href="https://lionblaze55.github.io/crownfall/">Website</a><a href="https://github.com/lionblaze55/crownfall">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/crownfall/play/">Play in your browser</a><a href="https://joshfaber.com/crownfall/">Website</a><a href="https://github.com/lionblaze55/crownfall">Source</a></p>
     </div>
     <div class="shots"><img src="img/crownfall.webp" alt="Four Crownfall battles: green fields, lava, ice and an eclipse" loading="lazy"></div>
   </article>
 
-  <article class="show full small" id="gridlock">
+  <article class="show game" id="gridlock">
     <div class="text">
       <h3><img src="img/icon-gridlock.webp" alt="" width="192" height="192">Gridlock: San Varro</h3>
       <p class="big">A top-down open-world crime game for phones and the browser.</p>
       <p>A city, countryside, traffic, police and a marketplace for cars and parts, all in one HTML file of plain JavaScript with no engine and no dependencies. The Android app can host a game for friends on the same Wi-Fi.</p>
       <p class="tech">JavaScript</p>
-      <p class="links"><a href="https://lionblaze55.github.io/gridlock/play/">Play in your browser</a><a href="https://lionblaze55.github.io/gridlock/">Website</a><a href="https://github.com/lionblaze55/gridlock">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/gridlock/play/">Play in your browser</a><a href="https://joshfaber.com/gridlock/">Website</a><a href="https://github.com/lionblaze55/gridlock">Source</a></p>
     </div>
     <div class="shots"><img src="img/gridlock.webp" alt="Driving through downtown at night in Gridlock" loading="lazy"></div>
   </article>
 
-  <article class="show full small" id="counterfoss">
+  <article class="show game" id="counterfoss">
     <div class="text">
       <h3><img src="img/icon-counterfoss.webp" alt="" width="192" height="192">counterfoss</h3>
       <p class="big">A tactical team shooter with servers anyone can host.</p>
@@ -90,74 +97,74 @@
   </div>
 </section>
 
-<section class="group phones">
+<section class="group">
   <div class="head"><h2>Phone apps</h2><p>Free replacements for the closed apps on a phone. None of them need an account or Google Play Services.</p></div>
-  <div class="pair">
+  <div class="grid apps">
 
-  <article class="show half" id="aquilo">
+  <article class="show app" id="aquilo">
     <div class="text">
       <h3><img src="img/icon-aquilo.webp" alt="" width="192" height="192">Aquilo</h3>
       <p class="big">A weather app with painted skies that follow the real sun, moon and wind.</p>
-      <p>It uses open data, with no account and no Google Play Services. The moon is drawn from a real lunar map wrapped on a sphere and lit for tonight's phase.</p>
+      <p>Forecasts come from open data. The moon is drawn from a real lunar map wrapped on a sphere and lit for tonight's phase.</p>
       <p class="tech">Kotlin, Jetpack Compose</p>
-      <p class="links"><a href="https://lionblaze55.github.io/aquilo/">Website</a><a href="https://github.com/lionblaze55/aquilo">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/aquilo/">Website</a><a href="https://github.com/lionblaze55/aquilo">Source</a></p>
     </div>
-    <div class="shots"><img src="img/aquilo.webp" alt="Aquilo's main screen at sunset" loading="lazy"><img src="img/aquilo-moon.webp" alt="Aquilo's moon view" loading="lazy"></div>
+    <div class="shots"><img src="img/aquilo.webp" alt="Aquilo's main screen at sunset" class="phone" loading="lazy"><img src="img/aquilo-moon.webp" alt="Aquilo's moon view" class="phone" loading="lazy"></div>
   </article>
 
-  <article class="show half" id="zenith">
+  <article class="show app" id="zenith">
     <div class="text">
       <h3><img src="img/icon-zenith.webp" alt="" width="192" height="192">Zenith</h3>
       <p class="big">Hold your phone up to the night sky and it shows what you're looking at.</p>
       <p>About 99,000 stars, the planets, 88 constellations and 1,500 galaxies, clusters and nebulae, all calculated on the phone so it works offline. Zoom in on a star and it becomes a glowing sphere made from its temperature, size and type.</p>
       <p class="tech">Kotlin, Jetpack Compose, OpenGL ES</p>
-      <p class="links"><a href="https://lionblaze55.github.io/zenith/">Website</a><a href="https://github.com/lionblaze55/zenith">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/zenith/">Website</a><a href="https://github.com/lionblaze55/zenith">Source</a></p>
     </div>
-    <div class="shots"><img src="img/zenith-milkyway.webp" alt="The Milky Way in Zenith" loading="lazy"><img src="img/zenith-moon.webp" alt="The Moon up close in Zenith" loading="lazy"></div>
+    <div class="shots"><img src="img/zenith-milkyway.webp" alt="The Milky Way in Zenith" class="phone" loading="lazy"><img src="img/zenith-moon.webp" alt="The Moon up close in Zenith" class="phone" loading="lazy"></div>
   </article>
 
-  <article class="show half" id="redline">
+  <article class="show app" id="redline">
     <div class="text">
       <h3><img src="img/icon-redline.webp" alt="" width="192" height="192">Redline</h3>
       <p class="big">Live gauges, trouble codes and drive logs from your car, with a cheap OBD-II adapter.</p>
       <p>It handles every OBD-II protocol over Bluetooth or Wi-Fi, plus J1939 for heavy trucks, and works around the quirks of budget ELM327 clones. Dashboard mode fills the screen with gauges, and can mirror them as a windshield HUD.</p>
       <p class="tech">Kotlin, Jetpack Compose</p>
-      <p class="links"><a href="https://lionblaze55.github.io/redline/">Website</a><a href="https://github.com/lionblaze55/redline">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/redline/">Website</a><a href="https://github.com/lionblaze55/redline">Source</a></p>
     </div>
-    <div class="shots"><img src="img/redline.webp" alt="Redline's dashboard" loading="lazy"><img src="img/redline-codes.webp" alt="Trouble codes in Redline" loading="lazy"></div>
+    <div class="shots"><img src="img/redline.webp" alt="Redline's dashboard" class="phone" loading="lazy"><img src="img/redline-codes.webp" alt="Trouble codes in Redline" class="phone" loading="lazy"></div>
   </article>
 
-  <article class="show half" id="vigil">
+  <article class="show app" id="vigil">
     <div class="text">
       <h3><img src="img/icon-vigil.webp" alt="" width="192" height="192">Vigil</h3>
       <p class="big">Watch, listen to and talk through your own IP cameras over your home network.</p>
       <p>There's no cloud in between. Audio keeps playing with the screen off, and motion clips record on a loop that overwrites the oldest. It's made for one Amcrest camera and works with most others that speak RTSP.</p>
       <p class="tech">Kotlin, Jetpack Compose</p>
-      <p class="links"><a href="https://lionblaze55.github.io/vigil/">Website</a><a href="https://github.com/lionblaze55/vigil">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/vigil/">Website</a><a href="https://github.com/lionblaze55/vigil">Source</a></p>
     </div>
-    <div class="shots"><img src="img/vigil.webp" alt="Vigil's camera list" loading="lazy"><img src="img/vigil-listen.webp" alt="Vigil's listen mode" loading="lazy"></div>
+    <div class="shots"><img src="img/vigil.webp" alt="Vigil's camera list" class="phone" loading="lazy"><img src="img/vigil-listen.webp" alt="Vigil's listen mode" class="phone" loading="lazy"></div>
   </article>
 
-  <article class="show half" id="waterfall">
+  <article class="show app" id="waterfall">
     <div class="text">
       <h3><img src="img/icon-waterfall.webp" alt="" width="192" height="192">Waterfall</h3>
       <p class="big">A one-handed launcher. Your favorites sit in one list, and everything else is a slide of the thumb along the alphabet.</p>
       <p>It has no internet permission at all, and an animation-free mode keeps old phones quick.</p>
       <p class="tech">Java</p>
-      <p class="links"><a href="https://lionblaze55.github.io/waterfall/">Website</a><a href="https://github.com/lionblaze55/waterfall">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/waterfall/">Website</a><a href="https://github.com/lionblaze55/waterfall">Source</a></p>
     </div>
-    <div class="shots"><img src="img/waterfall.webp" alt="Preview of Waterfall's home screen" loading="lazy"><img src="img/waterfall-letters.webp" alt="Preview of picking an app from the alphabet" loading="lazy"></div>
+    <div class="shots"><img src="img/waterfall.webp" alt="Preview of Waterfall's home screen" class="phone" loading="lazy"><img src="img/waterfall-letters.webp" alt="Preview of picking an app from the alphabet" class="phone" loading="lazy"></div>
   </article>
 
-  <article class="show half" id="frost">
+  <article class="show app" id="frost">
     <div class="text">
       <h3><img src="img/icon-frost.webp" alt="" width="192" height="192">Frost</h3>
       <p class="big">A tidy icon grid with a floating dock, folders that zoom open, live blur and springy animation.</p>
       <p>Written from scratch with no AndroidX and no WebView, down to its own spring physics.</p>
       <p class="tech">Kotlin</p>
-      <p class="links"><a href="https://lionblaze55.github.io/frost/">Website</a><a href="https://github.com/lionblaze55/frost">Source</a></p>
+      <p class="links"><a href="https://joshfaber.com/frost/">Website</a><a href="https://github.com/lionblaze55/frost">Source</a></p>
     </div>
-    <div class="shots"><img src="img/frost.webp" alt="Preview of Frost's home screen" loading="lazy"><img src="img/frost-folder.webp" alt="Preview of an open folder in Frost" loading="lazy"></div>
+    <div class="shots"><img src="img/frost.webp" alt="Preview of Frost's home screen" class="phone" loading="lazy"><img src="img/frost-folder.webp" alt="Preview of an open folder in Frost" class="phone" loading="lazy"></div>
   </article>
   </div>
 </section>
@@ -167,10 +174,11 @@
   <h2>Contact</h2>
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
-    <li><a href="https://github.com/lionblaze55">GitHub</a></li>
-    <li><a href="https://gitlab.com/lionblaze55">GitLab</a></li>
-    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219">LinkedIn</a></li>
-    <li><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
+    <li class="url"><a href="https://joshfaber.com/">joshfaber.com</a></li>
+    <li><a href="https://github.com/lionblaze55"><span class="label">GitHub</span><span class="url">github.com/lionblaze55</span></a></li>
+    <li><a href="https://gitlab.com/lionblaze55"><span class="label">GitLab</span><span class="url">gitlab.com/lionblaze55</span></a></li>
+    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
+    <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
   <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
 </footer>
