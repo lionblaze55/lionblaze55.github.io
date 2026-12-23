@@ -119,6 +119,7 @@ footer li a { display: inline-block; padding-block: 9px; }
 #crownfall { --bg: #2c2048; }
 #gridlock { --bg: #1c1b2b; }
 #counterfoss { --bg: #1f262e; }
+#void-trader { --bg: linear-gradient(160deg, #0e1a33, #070a12); }
 #aquilo { --bg: linear-gradient(200deg, #17306b, #4d4a86 45%, #a3564f); }
 #zenith { --bg: radial-gradient(120% 90% at 20% 20%, #1c2c66, #0a1130 55%, #050817); }
 #redline { --bg: #101317; }
@@ -139,6 +140,11 @@ footer li a { display: inline-block; padding-block: 9px; }
 .game { grid-template-rows: auto 1fr; }
 .game .shots { order: -1; }
 .game .shots img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+/* an odd game out at the end of the grid takes the full row, picture beside the words */
+@media (min-width: 900px) {
+  .grid > .game:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto; }
+  .grid > .game:last-child:nth-child(odd) .text { justify-content: center; }
+}
 /* counterfoss: three launcher pictures in the space of one */
 .art { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; aspect-ratio: 16 / 9; background: #000; }
 .game .art img { aspect-ratio: auto; }
