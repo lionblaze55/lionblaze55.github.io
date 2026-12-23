@@ -79,7 +79,7 @@ footer li a { display: inline-block; padding-block: 9px; }
 .area:hover h2 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 .area p { margin-top: 12px; max-width: 42ch; }
 .area > div:last-child { margin-top: auto; }
-.a-projects, .a-linux { grid-column: span 7; }
+.a-projects, .a-ethos { grid-column: span 7; }
 .a-projects > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .a-projects::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 20%, #000d 80%); }
 .a-projects > div { position: relative; z-index: 1; }
