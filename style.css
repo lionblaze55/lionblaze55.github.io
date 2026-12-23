@@ -34,6 +34,7 @@ a:hover { text-decoration-thickness: 4px; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
 pre { font: 15px/1.65 var(--code); }
 .nb { white-space: nowrap; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* a heading for screen readers; the tab already names the page */
 .soft { color: var(--soft); }
 .lead { font-size: clamp(20px, 2.1vw, 28px); line-height: 1.35; font-weight: 500; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 600; }
@@ -52,7 +53,8 @@ pre { font: 15px/1.65 var(--code); }
 
 /* The top of each inner page, and the heading above a section */
 .top { padding: clamp(40px, 7vw, 110px) var(--side) clamp(36px, 5vw, 72px); display: grid; gap: clamp(20px, 3vw, 40px); }
-.top .lead { max-width: 40em; }
+.top .lead { max-width: 26em; font-size: clamp(25px, 3.3vw, 46px); line-height: 1.16; font-weight: 600; letter-spacing: -.025em; }
+.lost .lead { font-size: clamp(20px, 2.1vw, 28px); letter-spacing: 0; font-weight: 500; }
 .head { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 48px; align-items: end; margin-bottom: clamp(28px, 4vw, 52px); }
 .head p { color: var(--soft); max-width: 56ch; }
 
@@ -175,7 +177,7 @@ footer li a { display: inline-block; padding-block: 9px; }
 .skills dd { color: var(--soft); }
 
 /* ---------- Ethos: a claim on the left, the proof on the right ---------- */
-.creed { font-size: clamp(28px, 4.9vw, 74px); line-height: 1.12; font-weight: 600; letter-spacing: -.03em; max-width: 19em; }
+.top .creed { font-size: clamp(28px, 4.9vw, 74px); line-height: 1.12; font-weight: 600; letter-spacing: -.03em; max-width: 19em; }
 .idea { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px clamp(32px, 6vw, 96px); align-items: start; padding: var(--space) 0; margin: 0 var(--side); border-top: 1px solid var(--line); }
 .idea > div:first-child { display: grid; gap: 16px; }
 .idea p { max-width: 52ch; }
@@ -320,7 +322,7 @@ td.none { font-weight: 650; background: var(--ink); color: #000; }
   .url { display: inline; }
   li.url { display: block; }
   .top { padding: 7px 0 9px; }
-  .top .lead { font-size: inherit; font-weight: 400; max-width: none; }
+  .top .lead { font-size: inherit; font-weight: 400; max-width: none; letter-spacing: 0; line-height: inherit; }
   .ledger { padding: 7px 0 5px; }
   .ledger h2 { font-size: 12pt; margin-bottom: 4px; break-after: avoid; }
   .entry { grid-template-columns: 1.15in 1fr; gap: 0 14px; padding-bottom: 6px; break-inside: avoid; }
