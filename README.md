@@ -21,8 +21,11 @@ right away.
 ## Adding a project
 
 Copy an `<article>` in `projects.html` and change the text, links and images. Its background color is set by its
-id under "Projects" in `style.css`. Then add its icon to the row at the top of that page and to the Projects panel
-in `index.html`, and a row to the "What each project connects to" table in `ethos.html`.
+id under "Projects" in `style.css`. Games sit three to a row, after one wide card. Then:
+
+- add its icon to the row at the top of that page and to the Projects panel in `index.html`
+- update the counts: "Fourteen projects" in `projects.html`, "seven games and six phone apps" in `index.html`
+- add it to the "What they connect to" table in `ethos.html`, in the row that goes online for the same things
 
 ## Adding a tab
 

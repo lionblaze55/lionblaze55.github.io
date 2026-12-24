@@ -82,8 +82,8 @@ footer li a { display: inline-block; padding-block: 9px; }
 .a-projects > * { position: relative; z-index: 1; }
 .a-projects > img { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .a-projects::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0009, #0000 32%, #0000 40%, #000d 85%); }
-.area .icons { display: flex; gap: clamp(5px, .6vw, 8px); max-width: none; margin: 0; }
-.icons img { flex: 0 1 38px; border-radius: 24%; }
+.area .icons { display: grid; grid-template-columns: repeat(14, minmax(0, 38px)); gap: clamp(5px, .6vw, 8px); max-width: none; margin: 0; }
+.icons img { border-radius: 24%; }
 .bars { height: 150px; position: relative; }
 .bars i { position: absolute; height: 14px; border-radius: 4px; background: #555; }
 .bars i:nth-child(1) { top: 128px } .bars i:nth-child(2) { top: 96px } .bars i:nth-child(3) { top: 64px } .bars i:nth-child(4) { top: 32px } .bars i:nth-child(5) { top: 0; background: #fff }
@@ -117,9 +117,11 @@ footer li a { display: inline-block; padding-block: 9px; }
 #epoch { --bg: linear-gradient(160deg, #3d3f92, #23245a); }
 #holotrace { --bg: #071a2b; }
 #crownfall { --bg: #2c2048; }
+#tessarch { --bg: #123a4c; }
+#duskblade { --bg: linear-gradient(170deg, #6d2a26, #321723); }
+#void-trader { --bg: linear-gradient(160deg, #0e1a33, #070a12); }
 #gridlock { --bg: #1c1b2b; }
 #counterfoss { --bg: #1f262e; }
-#void-trader { --bg: linear-gradient(160deg, #0e1a33, #070a12); }
 #aquilo { --bg: linear-gradient(200deg, #17306b, #4d4a86 45%, #a3564f); }
 #zenith { --bg: radial-gradient(120% 90% at 20% 20%, #1c2c66, #0a1130 55%, #050817); }
 #redline { --bg: #101317; }
@@ -136,15 +138,17 @@ footer li a { display: inline-block; padding-block: 9px; }
 .window { position: absolute; left: 0; top: 70px; width: 980px; max-width: none; border-radius: 14px; box-shadow: 0 0 0 1px #fff3, 0 24px 60px #0007; }
 .lead-project .phone { right: 44px; top: 130px; width: 236px; }
 
-/* Games: the picture on top, words below */
-.game { grid-template-rows: auto 1fr; }
+/* Games: one wide card, then three to a row with the picture on top */
+.games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.games .wide { grid-column: 1 / -1; grid-template: auto / 1.6fr 1fr; }
+.games .wide .text { padding: clamp(28px, 3vw, 44px); justify-content: center; }
+.games .wide .big { font-size: clamp(19px, 1.7vw, 23px); }
+.games .big { font-size: 18px; }
+.games .show:not(.wide) .text p:not(.big, .tech, .links) { font-size: 16px; }
+.games .show:not(.wide) .tech { margin-top: auto; }
+.game:not(.wide) { grid-template-rows: auto 1fr; }
 .game .shots { order: -1; }
 .game .shots img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-/* an odd game out at the end of the grid takes the full row, picture beside the words */
-@media (min-width: 900px) {
-  .grid > .game:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto; }
-  .grid > .game:last-child:nth-child(odd) .text { justify-content: center; }
-}
 /* counterfoss: three launcher pictures in the space of one */
 .art { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; aspect-ratio: 16 / 9; background: #000; }
 .game .art img { aspect-ratio: auto; }
@@ -205,10 +209,12 @@ figcaption { margin-top: 14px; font-size: 15px; color: var(--soft); }
 .matrix .head { grid-template-columns: 1fr 1.15fr; column-gap: clamp(32px, 6vw, 96px); margin-bottom: clamp(18px, 2.4vw, 30px); }
 table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 th, td { border-bottom: 1px solid var(--line); padding: 12px 8px; text-align: center; font-weight: 500; }
-th:first-child { text-align: left; padding-left: 0; width: 26%; }
+th:first-child { text-align: left; padding-left: 0; width: 40%; }
 thead th { vertical-align: bottom; line-height: 1.25; color: var(--soft); }
-tbody th { font-weight: 650; font-size: 19px; white-space: nowrap; }
-tbody th img { width: 38px; border-radius: 10px; display: inline-block; vertical-align: middle; margin-right: 14px; }
+tbody th { font-weight: 650; }
+tbody th div { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.who { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.who img { width: 34px; border-radius: 9px; }
 td span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 td:not(.none)::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #444; vertical-align: middle; }
 td.on::before { width: 26px; height: 26px; background: var(--ink); }
@@ -260,13 +266,15 @@ td.none { font-weight: 650; background: var(--ink); color: #000; }
 
 /* ---------- Narrow windows ---------- */
 @media (max-width: 1180px) {
+  .games { grid-template-columns: 1fr 1fr; }
+  .area .icons { grid-template-columns: repeat(7, minmax(0, 38px)); }
   .apps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 1080px) {
   .lead-project .phone { right: 24px; width: 200px; }
 }
 @media (max-width: 860px) {
-  .head, .matrix .head, .idea, .grid, .run { grid-template-columns: minmax(0, 1fr); }
+  .head, .matrix .head, .idea, .grid, .games .wide, .run { grid-template-columns: minmax(0, 1fr); }
   .area { grid-column: 1 / -1; min-height: 320px; }
   .lead-project { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 420px; min-height: 0; }
   .window { left: 28px; top: 24px; width: 760px; }
@@ -280,7 +288,7 @@ td.none { font-weight: 650; background: var(--ink); color: #000; }
   .t1, .t4 { grid-column: 1 / -1; }
   .three { grid-template-columns: minmax(0, 1fr); }
   .three article, .three article + article { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
-  tbody th img { width: 30px; margin-right: 10px; }
+  .who img { width: 28px; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
@@ -305,8 +313,10 @@ td.none { font-weight: 650; background: var(--ink); color: #000; }
   th:first-child { width: 33%; }
   th, td { padding-inline: 3px; }
   thead th { font-size: 13px; }
-  tbody th { font-size: 16px; }
-  tbody th img { display: none; }
+  tbody th { font-size: 15px; }
+  tbody th div { gap: 6px; }
+  .who { gap: 7px; }
+  .who img { width: 22px; border-radius: 6px; }
   .sway { grid-template-columns: minmax(0, 1fr); }
   .tile { grid-column: 1 / -1; }
 }
