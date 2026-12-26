@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ethos - Joshua Faber</title>
-<meta name="claude:search" content="Ethos page of a developer portfolio: why the projects are open source, privacy with a list of one app's permissions and a dot chart of what each project connects to, how people keep their own data, running your own servers, and credits.">
-<meta name="description" content="What I think software owes the people who use it">
+<meta name="claude:search" content="Ethos page of a developer portfolio: why the projects are open source, a list of the permissions one app asks for, a table of what each project uses the network for, where your data is kept, running your own game server, and credits.">
+<meta name="description" content="Why my projects are open source, and what they do with your data">
 <link rel="canonical" href="https://joshfaber.com/ethos.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://joshfaber.com/ethos.html">
 <meta property="og:title" content="Ethos - Joshua Faber">
-<meta property="og:description" content="What I think software owes the people who use it">
+<meta property="og:description" content="Why my projects are open source, and what they do with your data">
 <meta property="og:image" content="https://joshfaber.com/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -29,33 +29,33 @@
 <main id="main">
 <section class="top">
   <h1 class="vh">Ethos</h1>
-  <p class="creed">If something runs on your hardware, you should be able to see what it does, change it, and keep using it without asking anyone.</p>
+  <p class="lead">I think you should be able to read and change anything that runs on your own hardware. So everything I write is open source.</p>
 </section>
 
 <section class="idea" id="open-source">
   <div>
     <h2>Open source</h2>
-    <p>Everything I release is free software, nearly all of it under the <span class="nb">GPL-3.0</span> (Tessarch is MIT). You can read it, change it, share it and build your own version, and anyone who passes on a modified copy has to offer the same.</p>
-    <p>Reading only helps if the code makes sense, so each project comes with comments, documentation and notes on how it's put together.</p>
+    <p>Nearly everything here is under the <span class="nb">GPL-3.0</span>. Tessarch and Deathstack are MIT. You can read the code, change it and build your own version. With the GPL ones, if you pass on a modified copy you have to share your changes too.</p>
+    <p>I try to keep the code readable. Each project has comments, docs and notes on how it's put together.</p>
   </div>
   <figure><pre><b>$</b> git clone https://gitlab.com/lionblaze55/counterfoss.git
 <b>$</b> cd counterfoss
 <b>$</b> godot --headless --path . --import
-<b>$</b> godot --path .</pre><figcaption>Playing <a href="https://gitlab.com/lionblaze55/counterfoss">counterfoss</a> from source. There's nothing to compile</figcaption></figure>
+<b>$</b> godot --path .</pre><figcaption>Running <a href="https://gitlab.com/lionblaze55/counterfoss">counterfoss</a> from source. There's nothing to compile.</figcaption></figure>
 </section>
 
 <section class="idea" id="privacy">
   <div>
     <h2>Privacy</h2>
-    <p>What you do on your own device is your business. My apps have no ads, no analytics and no accounts, so there's nothing to opt out of and nothing for me to lose, sell or hand over.</p>
-    <p>An app should only ask for what it needs. Waterfall goes online once a day to look for a new version, and you can turn that off.</p>
+    <p>None of my apps have ads, analytics or accounts. I don't collect anything, so there's nothing for me to leak or sell.</p>
+    <p>I also think an app should only ask for the permissions it needs. This is everything Waterfall asks for. It only goes online to check for updates, and you can turn that off.</p>
   </div>
-  <figure class="perms"><dl><div><dt>QUERY_ALL_PACKAGES</dt><dd>A launcher has to see every installed app.</dd></div><div><dt>EXPAND_STATUS_BAR</dt><dd>Swipe down to open the notification shade.</dd></div><div><dt>REQUEST_DELETE_PACKAGES</dt><dd>&quot;Uninstall&quot; in the app menu hands off to the system uninstaller.</dd></div><div><dt>RECEIVE_BOOT_COMPLETED</dt><dd>Keeps scheduled automatic backups across restarts.</dd></div><div><dt>SET_ALARM</dt><dd>Typing &quot;5m&quot; in search starts a timer in your clock app.</dd></div><div><dt>ACCESS_HIDDEN_PROFILES</dt><dd>Android 15: lets the default launcher show and lock/unlock the Private Space.</dd></div><div><dt>READ_CALENDAR</dt><dd>Optional, asked for only when &quot;Next calendar event&quot; is switched on.</dd></div><div><dt>REQUEST_INSTALL_PACKAGES</dt><dd>Installing an update when you ask for it.</dd></div><div class="none"><dt>INTERNET</dt><dd>Checking GitHub for updates, and nothing else.</dd></div></dl><figcaption>Every permission Waterfall asks for. The reasons are in <a href="https://github.com/lionblaze55/waterfall/blob/main/app/src/main/AndroidManifest.xml">its manifest</a> too</figcaption></figure>
+  <figure class="perms"><dl><div><dt>QUERY_ALL_PACKAGES</dt><dd>A launcher has to see every installed app.</dd></div><div><dt>EXPAND_STATUS_BAR</dt><dd>Swipe down to open the notification shade.</dd></div><div><dt>REQUEST_DELETE_PACKAGES</dt><dd>&quot;Uninstall&quot; in the app menu hands off to the system uninstaller.</dd></div><div><dt>RECEIVE_BOOT_COMPLETED</dt><dd>Keeps scheduled automatic backups across restarts.</dd></div><div><dt>SET_ALARM</dt><dd>Typing &quot;5m&quot; in search starts a timer in your clock app.</dd></div><div><dt>ACCESS_HIDDEN_PROFILES</dt><dd>Android 15: lets the default launcher show and lock/unlock the Private Space.</dd></div><div><dt>READ_CALENDAR</dt><dd>Optional, asked for only when &quot;Next calendar event&quot; is switched on.</dd></div><div><dt>REQUEST_INSTALL_PACKAGES</dt><dd>Installing an update when you ask for it.</dd></div><div class="none"><dt>INTERNET</dt><dd>Only to check GitHub for updates.</dd></div></dl><figcaption>From <a href="https://github.com/lionblaze55/waterfall/blob/main/app/src/main/AndroidManifest.xml">Waterfall's manifest</a>, with the reasons given there.</figcaption></figure>
   <div class="matrix">
-    <div class="head"><h3>What they connect to</h3><p>Everything my projects go online for. The source is there if you'd like to check.</p></div>
+    <div class="head"><h3>What they connect to</h3><p>This is everything my projects use the network for. The source is there if you want to check.</p></div>
     <table>
       <thead><tr><th scope="col">Projects</th><th scope="col">Update checks</th><th scope="col">Your own network</th><th scope="col">Other players</th><th scope="col">Open weather data</th></tr></thead>
-      <tbody><tr><th scope="row"><div><span class="who"><img src="img/icon-epoch.webp" alt="" width="192" height="192">Epoch</span><span class="who"><img src="img/icon-void-trader.webp" alt="" width="192" height="192">Void Trader</span><span class="who"><img src="img/icon-zenith.webp" alt="" width="192" height="192">Zenith</span><span class="who"><img src="img/icon-redline.webp" alt="" width="192" height="192">Redline</span><span class="who"><img src="img/icon-waterfall.webp" alt="" width="192" height="192">Waterfall</span><span class="who"><img src="img/icon-frost.webp" alt="" width="192" height="192">Frost</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-aquilo.webp" alt="" width="192" height="192">Aquilo</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td><td class="on"><span>Yes</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-vigil.webp" alt="" width="192" height="192">Vigil</span></div></th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-duskblade.webp" alt="" width="192" height="192">Duskblade</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-holotrace.webp" alt="" width="192" height="192">Holotrace</span><span class="who"><img src="img/icon-crownfall.webp" alt="" width="192" height="192">Crownfall</span><span class="who"><img src="img/icon-tessarch.webp" alt="" width="192" height="192">Tessarch</span><span class="who"><img src="img/icon-counterfoss.webp" alt="" width="192" height="192">counterfoss</span></div></th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-gridlock.webp" alt="" width="192" height="192">Gridlock</span></div></th><td><span>No</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td></tr></tbody>
+      <tbody><tr><th scope="row"><div><span class="who"><img src="img/icon-epoch.webp" alt="" width="192" height="192">Epoch</span><span class="who"><img src="img/icon-deathstack.webp" alt="" width="192" height="192">Deathstack</span><span class="who"><img src="img/icon-void-trader.webp" alt="" width="192" height="192">Void Trader</span><span class="who"><img src="img/icon-zenith.webp" alt="" width="192" height="192">Zenith</span><span class="who"><img src="img/icon-redline.webp" alt="" width="192" height="192">Redline</span><span class="who"><img src="img/icon-waterfall.webp" alt="" width="192" height="192">Waterfall</span><span class="who"><img src="img/icon-frost.webp" alt="" width="192" height="192">Frost</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-aquilo.webp" alt="" width="192" height="192">Aquilo</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td><td class="on"><span>Yes</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-vigil.webp" alt="" width="192" height="192">Vigil</span></div></th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-duskblade.webp" alt="" width="192" height="192">Duskblade</span></div></th><td class="on"><span>Yes</span></td><td><span>No</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-holotrace.webp" alt="" width="192" height="192">Holotrace</span><span class="who"><img src="img/icon-crownfall.webp" alt="" width="192" height="192">Crownfall</span><span class="who"><img src="img/icon-tessarch.webp" alt="" width="192" height="192">Tessarch</span><span class="who"><img src="img/icon-counterfoss.webp" alt="" width="192" height="192">counterfoss</span></div></th><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td></tr><tr><th scope="row"><div><span class="who"><img src="img/icon-gridlock.webp" alt="" width="192" height="192">Gridlock</span></div></th><td><span>No</span></td><td class="on"><span>Yes</span></td><td><span>No</span></td><td><span>No</span></td></tr></tbody>
     </table>
   </div>
 </section>
@@ -63,25 +63,25 @@
 <section class="idea" id="your-data">
   <div>
     <h2>Your data</h2>
-    <p>Nothing of yours sits on a server of mine. Camera clips, drive logs and settings stay on your phone.</p>
-    <p>Epoch is the clearest example. A whole household budget is a few plain files in a folder you choose, and you can open them in any text editor.</p>
+    <p>I don't run any servers that hold your data. Camera clips, drive logs and settings stay on your phone.</p>
+    <p>Epoch keeps a whole household budget as a few plain files in a folder you pick. You can open them in a text editor.</p>
   </div>
-  <figure class="folder"><p>Budget</p><ul><li>plan-2026-11.json</li><li>plan-2026-12.json</li><li>tx-phone-2026-12.jsonl</li><li>tx-laptop-2026-12.jsonl</li></ul><figcaption>How Epoch names its files, with example devices</figcaption></figure>
+  <figure class="folder"><p>Budget/</p><ul><li>plan-2026-11.json</li><li>plan-2026-12.json</li><li>tx-phone-2026-12.jsonl</li><li>tx-laptop-2026-12.jsonl</li></ul><figcaption>Epoch's files. The device names are examples.</figcaption></figure>
 </section>
 
 <section class="idea" id="run-it-yourself">
   <div>
     <h2>Run it yourself</h2>
-    <p>A game shouldn't end because a company switched off its servers. Every copy of counterfoss is also a dedicated server and a master server, so a community can keep it going without me.</p>
-    <p>It should also run on hardware you already have, so a server asks for very little.</p>
+    <p>Online games die when the company turns the servers off. Every copy of counterfoss can also run as a dedicated server or a master server, so it doesn't depend on me.</p>
+    <p>A server doesn't need much hardware either.</p>
     <p class="links"><a href="linux.html#servers">How to host one</a></p>
   </div>
-  <figure class="count"><p><b>1</b><span>CPU core for a five-a-side match with bots</span></p><p><b>0</b><span>graphics cards</span></p></figure>
+  <figure class="count"><p><b>1</b><span>CPU core for a 5v5 match with bots</span></p><p><b>0</b><span>graphics cards needed</span></p></figure>
 </section>
 
 <section class="credits" id="credits">
-  <div class="head"><h2>Credits</h2><p>All of this is built on other people's open work. Each project lists its sources and licenses in full.</p></div>
-  <dl><div><dt>Waterfall</dt><dd>Search code from KISS Launcher, weather from Fokus Launcher, and the Arcticons icon set</dd></div><div><dt>Zenith</dt><dd>Stellarium, d3-celestial and the HYG star database, Axel Mellinger's Milky Way panorama, Johan Meuris' constellation drawings and NASA maps</dd></div><div><dt>Aquilo</dt><dd>Forecasts from Open-Meteo and a lunar map from Solar System Scope</dd></div><div><dt>Void Trader</dt><dd>The galaxy, ships, art and sounds of Endless Sky, and commodity descriptions from Naev</dd></div><div><dt>Epoch</dt><dd>Sync between devices by Syncthing</dd></div><div><dt>counterfoss</dt><dd>The Godot engine and Jolt Physics, with sound recordings shared under CC0 and CC BY</dd></div></dl>
+  <div class="head"><h2>Credits</h2><p>None of this would exist without other people's open-source work. Each project has its full credits and licenses.</p></div>
+  <dl><div><dt>Waterfall</dt><dd>Search code from KISS Launcher, weather from Fokus Launcher, and the Arcticons icon set</dd></div><div><dt>Zenith</dt><dd>Stellarium, d3-celestial and the HYG star database, Axel Mellinger's Milky Way panorama, Johan Meuris' constellation drawings and NASA maps</dd></div><div><dt>Aquilo</dt><dd>Forecasts from Open-Meteo and a lunar map from Solar System Scope</dd></div><div><dt>Void Trader</dt><dd>The galaxy, ships, art and sounds of Endless Sky, and commodity descriptions from Naev</dd></div><div><dt>Deathstack</dt><dd>Inspired by Cogmind by Josh Ge (Grid Sage Games)</dd></div><div><dt>Epoch</dt><dd>Sync between devices by Syncthing</dd></div><div><dt>counterfoss</dt><dd>The Godot engine and Jolt Physics, and sound recordings shared under CC0 and CC BY</dd></div></dl>
 </section>
 </main>
 
@@ -95,7 +95,7 @@
     <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
     <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
-  <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
+  <p class="fine">Plain HTML and CSS. No scripts, cookies or trackers.</p>
 </footer>
 
 </body>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joshua Faber</title>
-<meta name="claude:search" content="Dark personal site for Joshua Faber, a Linux systems engineer who builds free software. The front page has a large name and four panels that lead to his projects, resume, Linux setup and ethos. A developer portfolio.">
+<meta name="claude:search" content="Personal site of Joshua Faber, a Linux systems engineer who writes open-source games and Android apps. The front page has four panels that lead to his projects, resume, Linux setup and ethos.">
 <meta name="description" content="Linux systems engineer and free software developer">
 <link rel="canonical" href="https://joshfaber.com/">
 <meta property="og:type" content="website">
@@ -16,7 +16,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -30,28 +30,28 @@
 <section class="top home">
   <h1 class="vh">Joshua Faber</h1>
   <p class="lead">Linux systems engineer and free software developer</p>
-  <p class="soft">I run Linux systems for a living, and at home too. I build games, servers and apps that you can host yourself, take apart and share.</p>
+  <p class="soft">I run Linux at work and at home. In my spare time I write games and Android apps, and all of it is open source.</p>
 </section>
 
 <section class="areas">
-  <a class="area a-projects" href="projects.html">
-    <img src="img/holotrace.webp" alt="">
-    <p class="icons" aria-hidden="true"><img src="img/icon-epoch.webp" alt="" width="192" height="192"><img src="img/icon-holotrace.webp" alt="" width="192" height="192"><img src="img/icon-crownfall.webp" alt="" width="192" height="192"><img src="img/icon-tessarch.webp" alt="" width="192" height="192"><img src="img/icon-duskblade.webp" alt="" width="192" height="192"><img src="img/icon-void-trader.webp" alt="" width="192" height="192"><img src="img/icon-gridlock.webp" alt="" width="192" height="192"><img src="img/icon-counterfoss.webp" alt="" width="192" height="192"><img src="img/icon-aquilo.webp" alt="" width="192" height="192"><img src="img/icon-zenith.webp" alt="" width="192" height="192"><img src="img/icon-redline.webp" alt="" width="192" height="192"><img src="img/icon-vigil.webp" alt="" width="192" height="192"><img src="img/icon-waterfall.webp" alt="" width="192" height="192"><img src="img/icon-frost.webp" alt="" width="192" height="192"></p>
-    <div><h2>Projects</h2><p>A budget that syncs without a cloud, seven games and six phone apps.</p></div>
+  <a class="area" href="projects.html">
+    <div class="pic photo"><img src="img/holotrace.webp" alt=""></div>
+    <div><h2>Projects</h2><p>A budget app, eight games and six Android apps.</p></div>
   </a>
-  <a class="area a-work" href="work.html">
-    <div class="bars" aria-hidden="true"><i style="left:0;width:11.1%"></i><i style="left:22.2%;width:22.2%"></i><i style="left:33.3%;width:22.2%"></i><i style="left:55.6%;width:33.3%"></i><i style="left:77.8%;width:22.2%"></i></div>
-    <div><h2>Work</h2><p>Principal Linux systems engineer, working in IT since 2018. My full resume is here.</p></div>
+  <a class="area" href="work.html">
+    <div class="pic"><div class="bars" aria-hidden="true"><i style="left:0;width:11.1%"></i><i style="left:22.2%;width:22.2%"></i><i style="left:33.3%;width:22.2%"></i><i style="left:55.6%;width:33.3%"></i><i style="left:77.8%;width:22.2%"></i></div></div>
+    <div><h2>Work</h2><p>My resume. Linux systems engineering, in IT since 2018.</p></div>
   </a>
-  <a class="area a-linux" href="linux.html">
-    <pre aria-hidden="true"><b>set</b> $mod Mod4
+  <a class="area" href="linux.html">
+    <div class="pic"><pre aria-hidden="true"><b>set</b> $mod Mod4
 <b>set</b> $term foot
 <b>set</b> $menu fuzzel
-<b>set</b> $file thunar</pre>
-    <div><h2>Linux</h2><p>My computers and servers, from the system image to the desktop: Debian, NixOS, Fedora Atomic and Sway.</p></div>
+<b>set</b> $file thunar</pre></div>
+    <div><h2>Linux</h2><p>My dotfiles, and the repos that build my machines on Debian, NixOS and Fedora Atomic.</p></div>
   </a>
-  <a class="area a-ethos" href="ethos.html">
-    <div><h2>Ethos</h2><p>What I think software owes the people who use it: open source, privacy, their own data, and servers they can run themselves.</p></div>
+  <a class="area" href="ethos.html">
+    <div class="pic"><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></div></div>
+    <div><h2>Ethos</h2><p>Why it's all open source, and what my apps do and don't send over the network.</p></div>
   </a>
 </section>
 </main>
@@ -66,7 +66,7 @@
     <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
     <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
-  <p class="fine">This site is plain HTML and CSS with no scripts, no cookies and no trackers. View source works fine.</p>
+  <p class="fine">Plain HTML and CSS. No scripts, cookies or trackers.</p>
 </footer>
 
 </body>
