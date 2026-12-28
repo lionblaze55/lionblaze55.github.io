@@ -21,10 +21,11 @@ right away.
 ## Adding a project
 
 Copy an `<article>` in `projects.html` and change the text, links and picture. Games and phone apps each have their
-own grid. The first two games are shown a little bigger. Then:
+own grid. Games are three to a row. The first three apps are too, and the ones after that are
+four to a row, so with a different number of apps change `.apps` in `style.css` to fill the last row. Then:
 
 - add it to the list of names at the top of that page
-- update the counts: "Fifteen projects" in `projects.html`, "eight games and six Android apps" in `index.html`
+- update the counts: "Seventeen projects" in `projects.html`, "nine games and seven Android apps" in `index.html`
 - add it to the "What they connect to" table in `ethos.html`, in the row that uses the network for the same things
 
 ## Adding a tab

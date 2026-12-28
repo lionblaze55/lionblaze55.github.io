@@ -111,10 +111,8 @@ footer li a { display: inline-block; padding-block: 7px; }
 .show .tech { font-size: 14px; }
 .show .links { margin-top: 2px; }
 
-/* Games: the first two a little bigger, then three to a row */
-.games { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.games .show { grid-column: span 2; }
-.games .show:nth-child(-n+2) { grid-column: span 3; }
+/* Games: three to a row */
+.games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .game .shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 /* counterfoss: three launcher pictures in the space of one */
 .art { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 2px; aspect-ratio: 16 / 9; background: #000; }
@@ -122,7 +120,10 @@ footer li a { display: inline-block; padding-block: 7px; }
 .art img:first-child { grid-row: span 2; }
 
 /* Phone apps: two screens side by side in a box */
-.apps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.apps { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+/* Three to a row, then four, so seven apps fill both rows */
+.apps .show { grid-column: span 4; }
+.apps .show:nth-child(n+4) { grid-column: span 3; }
 .pair, .desk { position: relative; aspect-ratio: 16 / 10; }
 .pair img, .desk img { position: absolute; box-shadow: 0 0 0 1px #ffffff1f; }
 .pair img { width: 33%; left: 14%; top: 11%; border-radius: 7% / 3.4%; }
@@ -236,8 +237,8 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
 
 /* ---------- Narrow windows ---------- */
 @media (max-width: 1080px) {
-  .games .show, .games .show:nth-child(-n+2) { grid-column: span 3; }
-  .apps { grid-template-columns: 1fr 1fr; }
+  .games, .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
 }
 @media (max-width: 860px) {
   .head, .matrix .head, .idea, .feature, .run { grid-template-columns: minmax(0, 1fr); }
@@ -253,8 +254,7 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
   .three article, .three article + article { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--line); }
 }
 @media (max-width: 640px) {
-  .areas, .apps { grid-template-columns: minmax(0, 1fr); }
-  .games .show, .games .show:nth-child(-n+2) { grid-column: 1 / -1; }
+  .areas, .games, .apps { grid-template-columns: minmax(0, 1fr); }
   .area { grid-template-rows: 150px auto; }
   .bar { flex-direction: column; align-items: stretch; gap: 0; padding-block: 6px 8px; }
   .bar .me { padding-block: 4px; }
