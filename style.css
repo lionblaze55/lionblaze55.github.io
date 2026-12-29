@@ -111,8 +111,11 @@ footer li a { display: inline-block; padding-block: 7px; }
 .show .tech { font-size: 14px; }
 .show .links { margin-top: 2px; }
 
-/* Games: three to a row */
-.games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Games: two rows of three, then four, so ten games fill every row */
+.games { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.games .show { grid-column: span 4; }
+.games .show:nth-child(n+7) { grid-column: span 3; }
+.games .show:nth-child(n+7) .links { column-gap: 13px; }
 .game .shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 /* counterfoss: three launcher pictures in the space of one */
 .art { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 2px; aspect-ratio: 16 / 9; background: #000; }
@@ -238,7 +241,7 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
 /* ---------- Narrow windows ---------- */
 @media (max-width: 1080px) {
   .games, .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
+  .games .show, .games .show:nth-child(n+7), .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
 }
 @media (max-width: 860px) {
   .head, .matrix .head, .idea, .feature, .run { grid-template-columns: minmax(0, 1fr); }
