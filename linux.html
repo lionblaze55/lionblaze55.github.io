@@ -7,34 +7,51 @@
 <meta name="claude:search" content="Linux page of a developer portfolio: a tiled panel in the colors of his own desktop, his Sway dotfiles, the Fedora Atomic, NixOS and Debian repos that build his computers, and how to host a game server with Docker.">
 <meta name="description" content="My Linux computers and servers">
 <link rel="canonical" href="https://joshfaber.com/linux.html">
+
+<!-- The card shown when someone shares a link to this page -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://joshfaber.com/linux.html">
 <meta property="og:title" content="Linux - Joshua Faber">
 <meta property="og:description" content="My Linux computers and servers">
 <meta property="og:image" content="https://joshfaber.com/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
+
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Cpath d='M20 7v18' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 11h7M8 16h5M8 21h7' stroke='%23edf2f6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
+
+<!-- Tabs. The same on every page, apart from aria-current, which marks the one you are on -->
 <header class="bar">
   <a class="me" href="index.html">Joshua Faber</a>
-  <nav aria-label="Pages"><a href="projects.html">Projects</a><a href="work.html">Work</a><a href="linux.html" aria-current="page">Linux</a><a href="ethos.html">Ethos</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Pages">
+    <a href="projects.html">Projects</a>
+    <a href="work.html">Work</a>
+    <a href="linux.html" aria-current="page">Linux</a>
+    <a href="ethos.html">Ethos</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main id="main">
-<section class="top">
-  <h1 class="vh">Linux</h1>
-  <p class="lead">Everything I run at home is in git, so a fresh install only takes a few commands. It's all public. Take whatever's useful!</p>
-</section>
 
-<section class="sway" aria-label="Sway desktop">
-  <div class="tile t1"><h2>Sway desktop</h2>
-    <pre><b>set</b> $mod Mod4
+  <section class="top">
+    <h1 class="vh">Linux</h1>
+    <p class="lead">
+      Everything I run at home is in git, so a fresh install only takes a few commands. It's all public. Take
+      whatever's useful!
+    </p>
+  </section>
+
+  <!-- Sway desktop: four tiles -->
+  <section class="sway" aria-label="Sway desktop">
+    <div class="tile t1">
+      <h2>Sway desktop</h2>
+      <pre><b>set</b> $mod Mod4
 <b>set</b> $left h
 <b>set</b> $down j
 <b>set</b> $up k
@@ -45,49 +62,147 @@
 
 <b>bindsym</b> $mod+Return <i>exec $term</i>
 <b>bindsym</b> $mod+d <i>exec $menu</i>
-<b>bindsym</b> $mod+Shift+q <i>kill</i></pre></div>
-  <div class="tile t2"><h3>Around it</h3><dl><dt>Bar</dt><dd>Waybar</dd><dt>Notifications</dt><dd>swaync</dd><dt>Sound</dt><dd>PipeWire</dd><dt>Screenshots</dt><dd>grimshot</dd><dt>Wallpaper</dt><dd>swaybg</dd><dt>Idle</dt><dd>swayidle</dd></dl></div>
-  <div class="tile t3"><h3>Colors</h3><ul><li style="background:#161616">161616</li><li style="background:#262626">262626</li><li style="background:#525252">525252</li><li style="background:#33b1ff;color:#000">33b1ff</li><li style="background:#ee5396;color:#000">ee5396</li></ul></div>
-  <div class="tile t4"><p>I manage my dotfiles with stow and keep them in a Syncthing folder. They're commented, so you should be able to follow them.</p><p class="links"><a href="https://github.com/lionblaze55/dotfiles_desktop">Desktop dotfiles</a><a href="https://github.com/lionblaze55/dotfiles_laptop">Laptop dotfiles</a></p></div>
-</section>
+<b>bindsym</b> $mod+Shift+q <i>kill</i></pre>
+    </div>
+    <div class="tile t2">
+      <h3>Around it</h3>
+      <dl>
+        <dt>Bar</dt>
+        <dd>Waybar</dd>
+        <dt>Notifications</dt>
+        <dd>swaync</dd>
+        <dt>Sound</dt>
+        <dd>PipeWire</dd>
+        <dt>Screenshots</dt>
+        <dd>grimshot</dd>
+        <dt>Wallpaper</dt>
+        <dd>swaybg</dd>
+        <dt>Idle</dt>
+        <dd>swayidle</dd>
+      </dl>
+    </div>
+    <div class="tile t3">
+      <h3>Colors</h3>
+      <ul>
+        <li style="background:#161616">161616</li>
+        <li style="background:#262626">262626</li>
+        <li style="background:#525252">525252</li>
+        <li style="background:#33b1ff;color:#000">33b1ff</li>
+        <li style="background:#ee5396;color:#000">ee5396</li>
+      </ul>
+    </div>
+    <div class="tile t4">
+      <p>
+        I manage my dotfiles with stow and keep them in a Syncthing folder. They're commented, so you should be able
+        to follow them.
+      </p>
+      <p class="links">
+        <a href="https://github.com/lionblaze55/dotfiles_desktop">Desktop dotfiles</a>
+        <a href="https://github.com/lionblaze55/dotfiles_laptop">Laptop dotfiles</a>
+      </p>
+    </div>
+  </section>
 
-<section class="systems" id="systems">
-  <div class="head"><h2>Systems</h2><p>I've set up the same machines three different ways so far. Each repo builds my desktops, laptops and a TV box from scratch.</p></div>
-  <div class="three">
-    <article><p class="year">2025</p><h3>Fedora Atomic</h3><p>My own images, built with BlueBuild on top of Fedora's Sway and Kinoite desktops. GitHub Actions builds and signs them, and each computer updates by switching to the new image.</p><p class="links"><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a></p></article>
-    <article><p class="year">Early 2026</p><h3>NixOS</h3><p>One flake for five computers, with shared modules for workstations, servers and the TV. After a rebuild, the machine matches the repo.</p><p class="links"><a href="https://github.com/lionblaze55/jnix">jnix</a></p></article>
-    <article><p class="year">Mid 2026</p><h3>Debian</h3><p>A package list for each machine, and an Ansible playbook that takes a minimal install to a full Sway desktop.</p><p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p></article>
-  </div>
-</section>
+  <!-- ========== Systems ========== -->
+  <section class="systems" id="systems">
+    <div class="head">
+      <h2>Systems</h2>
+      <p>
+        I've set up the same machines three different ways so far. Each repo builds my desktops, laptops and a TV box
+        from scratch.
+      </p>
+    </div>
+    <div class="three">
 
-<section class="servers" id="servers">
-  <div class="head"><h2>Servers</h2><p>I run a counterfoss server for games with friends. You can run one too. A spare PC or a small cloud machine is enough.</p></div>
-  <div class="run">
-    <pre><b>$</b> docker build -t counterfoss-server .
+      <article>
+        <p class="year">2025</p>
+        <h3>Fedora Atomic</h3>
+        <p>
+          My own images, built with BlueBuild on top of Fedora's Sway and Kinoite desktops. GitHub Actions builds and
+          signs them, and each computer updates by switching to the new image.
+        </p>
+        <p class="links"><a href="https://github.com/lionblaze55/atomic-j">atomic-j</a></p>
+      </article>
+
+      <article>
+        <p class="year">Early 2026</p>
+        <h3>NixOS</h3>
+        <p>
+          One flake for five computers, with shared modules for workstations, servers and the TV. After a rebuild, the
+          machine matches the repo.
+        </p>
+        <p class="links"><a href="https://github.com/lionblaze55/jnix">jnix</a></p>
+      </article>
+
+      <article>
+        <p class="year">Mid 2026</p>
+        <h3>Debian</h3>
+        <p>
+          A package list for each machine, and an Ansible playbook that takes a minimal install to a full Sway
+          desktop.
+        </p>
+        <p class="links"><a href="https://github.com/lionblaze55/debian-install">debian-install</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== Servers ========== -->
+  <section class="servers" id="servers">
+    <div class="head">
+      <h2>Servers</h2>
+      <p>
+        I run a counterfoss server for games with friends. You can run one too. A spare PC or a small cloud machine is
+        enough.
+      </p>
+    </div>
+    <div class="run">
+      <pre><b>$</b> docker build -t counterfoss-server .
 <b>$</b> docker run -d \
     -p 27500:27500/udp \
     -p 27501:27501/udp \
     -v $PWD/data:/opt/counterfoss/data \
     counterfoss-server</pre>
-    <ul>
-      <li><b>Docker or systemd</b>The Linux package has a Dockerfile and a service file.</li>
-      <li><b>One config file</b>Settings are in server.json. Environment variables override them.</li>
-      <li><b>Server list</b>Servers on your LAN show up on their own. Internet ones register with a master server, which you can host too.</li>
-      <li><b>Tests</b>The test suites are set up to run on Forgejo.</li>
-    </ul>
-  </div>
-  <p class="links"><a href="https://gitlab.com/lionblaze55/counterfoss/-/blob/master/SERVER.md">Server guide</a><a href="https://gitlab.com/lionblaze55/counterfoss">Source on GitLab</a></p>
-</section>
+      <ul>
+        <li><b>Docker or systemd</b>The Linux package has a Dockerfile and a service file.</li>
+        <li><b>One config file</b>Settings are in server.json. Environment variables override them.</li>
+        <li>
+          <b>Server list</b>Servers on your LAN show up on their own. Internet ones register with a master server,
+          which you can host too.
+        </li>
+        <li><b>Tests</b>The test suites are set up to run on Forgejo.</li>
+      </ul>
+    </div>
+    <p class="links">
+      <a href="https://gitlab.com/lionblaze55/counterfoss/-/blob/master/SERVER.md">Server guide</a>
+      <a href="https://gitlab.com/lionblaze55/counterfoss">Source on GitLab</a>
+    </p>
+  </section>
 </main>
 
+<!-- Contact. The same on every page. The "url" parts only show when printed -->
 <footer id="contact">
   <h2>Contact</h2>
   <p class="mail"><a href="mailto:jmf1@pm.me">jmf1@pm.me</a></p>
   <ul>
     <li class="url"><a href="https://joshfaber.com/">joshfaber.com</a></li>
-    <li><a href="https://github.com/lionblaze55"><span class="label">GitHub</span><span class="url">github.com/lionblaze55</span></a></li>
-    <li><a href="https://gitlab.com/lionblaze55"><span class="label">GitLab</span><span class="url">gitlab.com/lionblaze55</span></a></li>
-    <li><a href="https://www.linkedin.com/in/joshua-faber-988842219"><span class="label">LinkedIn</span><span class="url">linkedin.com/in/joshua-faber-988842219</span></a></li>
+    <li>
+      <a href="https://github.com/lionblaze55">
+        <span class="label">GitHub</span>
+        <span class="url">github.com/lionblaze55</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://gitlab.com/lionblaze55">
+        <span class="label">GitLab</span>
+        <span class="url">gitlab.com/lionblaze55</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/joshua-faber-988842219">
+        <span class="label">LinkedIn</span>
+        <span class="url">linkedin.com/in/joshua-faber-988842219</span>
+      </a>
+    </li>
     <li class="kofi"><a href="https://ko-fi.com/lionblaze55">Support my projects on Ko-fi</a></li>
   </ul>
   <p class="fine">Plain HTML and CSS. No scripts, cookies or trackers.</p>

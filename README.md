@@ -6,7 +6,8 @@ The source for https://joshfaber.com/. Plain HTML and CSS, no scripts. There's n
 - `projects.html`, `work.html`, `linux.html`, `ethos.html`: one page per tab
 - `404.html`: shown for an address that doesn't exist
 - `style.css`: colors and type at the top, then one block per page
-- `img/`: screenshots. Replace a file and keep its name to update one
+- `img/`: screenshots, project icons and `favicon.svg`, the icon in the browser tab. Replace a file and keep its name to
+  update one
 - `fonts/`: Mona Sans, under the license beside it
 - `CNAME`: tells GitHub Pages to serve the site at joshfaber.com
 
@@ -20,15 +21,21 @@ right away.
 
 ## Adding a project
 
-Copy an `<article>` in `projects.html` and change the text, links and picture. The picture links to the
-project's website too. Games and phone apps each have their
-own grid. The first six games are three to a row and the ones after that are four to a row. The first three apps are
-three to a row, and the rest are four to a row. With a different number of either, change `.games` or `.apps` in
-`style.css` to fill the last row. Then:
+Copy an `<article>` in `projects.html` and change the text, links and picture. The picture and the title both link to
+the project's website. Games and phone apps each have their own grid. The first six games are three to a row and the
+ones after that are four to a row. The first three apps are three to a row, and the rest are four to a row. With a
+different number of either, change `.games` or `.apps` in `style.css` to fill the last row. Then:
 
 - add it to the list of names at the top of that page
 - update the counts: "Eighteen projects" in `projects.html`, "ten games and seven Android apps" in `index.html`
 - add it to the "What they connect to" table in `ethos.html`, in the row that uses the network for the same things
+
+## Keeping it tidy
+
+- Indent with two spaces, one level for each tag inside another.
+- Put a comment above each part of a page saying what it is.
+- Wrap long paragraphs at about 120 characters. The browser ignores the line breaks, except inside `<pre>`.
+- In `style.css`, a rule with up to three settings stays on one line. A longer one gets a line for each.
 
 ## Adding a tab
 
