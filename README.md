@@ -20,7 +20,8 @@ right away.
 
 ## Adding a project
 
-Copy an `<article>` in `projects.html` and change the text, links and picture. Games and phone apps each have their
+Copy an `<article>` in `projects.html` and change the text, links and picture. The picture links to the
+project's website too. Games and phone apps each have their
 own grid. The first six games are three to a row and the ones after that are four to a row. The first three apps are
 three to a row, and the rest are four to a row. With a different number of either, change `.games` or `.apps` in
 `style.css` to fill the last row. Then:
