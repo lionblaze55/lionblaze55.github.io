@@ -22,12 +22,12 @@ right away.
 ## Adding a project
 
 Copy an `<article>` in `projects.html` and change the text, links and picture. The picture and the title both link to
-the project's website. Games and phone apps each have their own grid. In both, the first three are three to a row and
-the ones after that are four to a row. With a different number of either, change `.games` or `.apps` in `style.css` to
-fill the last row. Then:
+the project's website. Games and phone apps each have their own grid. Games are three to a row. The first three phone
+apps are three to a row and the ones after that are four to a row. With a different number of either, change `.games`
+or `.apps` in `style.css` to fill the last row. Then:
 
 - add it to the list of names at the top of that page
-- update the counts: "Nineteen projects" in `projects.html`, "eleven games and seven Android apps" in `index.html`
+- update the counts: "Twenty projects" in `projects.html`, "twelve games and seven Android apps" in `index.html`
 - add it to the "What they connect to" table in `ethos.html`, in the row that uses the network for the same things
 
 ## Keeping it tidy

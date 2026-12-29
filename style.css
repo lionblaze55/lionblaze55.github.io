@@ -320,11 +320,8 @@ footer li a { display: inline-block; padding-block: 7px; }
 .show .tech { font-size: 14px; }
 .show .links { margin-top: 2px; }
 
-/* Games: one row of three, then rows of four, so eleven games fill every row */
-.games { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-.games .show { grid-column: span 4; }
-.games .show:nth-child(n+4) { grid-column: span 3; }
-.games .show:nth-child(n+4) .links { column-gap: 13px; }
+/* Games: three to a row, so twelve games fill every row */
+.games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .game .shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 
 /* counterfoss: three launcher pictures in the space of one */
@@ -641,7 +638,7 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
 /* ---------- Narrow windows ---------- */
 @media (max-width: 1080px) {
   .games, .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .games .show, .games .show:nth-child(n+4), .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
+  .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
 }
 @media (max-width: 860px) {
   .head, .matrix .head, .idea, .feature, .run { grid-template-columns: minmax(0, 1fr); }
