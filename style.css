@@ -262,32 +262,18 @@ footer li a { display: inline-block; padding-block: 7px; }
 /* A wrong address */
 .lost { min-height: 46vh; align-content: start; }
 
-/* ---------- Projects: a picture, then a few plain lines ---------- */
+/* ---------- Projects: one bigger block for Epoch, then a grid of small ones ---------- */
+.group { padding: 0 var(--side); margin-bottom: clamp(52px, 6vw, 84px); }
+.group .head { align-items: baseline; margin-bottom: clamp(20px, 2.2vw, 28px); }
+.group .head p { font-size: 15px; }
 
-/* The list of names at the top */
-.jump {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 22px;
-  font-size: 15px;
-}
-.jump a {
-  display: flex;
+/* Epoch: a browser window with the phone in front, words beside it */
+.feature {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: clamp(24px, 4vw, 56px);
   align-items: center;
-  gap: 8px;
-  padding-block: 5px;
-  text-decoration: none;
-  color: var(--soft);
-  white-space: nowrap;
 }
-.jump a:hover { color: var(--ink); }
-.jump img { width: 22px; border-radius: 6px; }
-.group { padding: 0 var(--side); margin-bottom: clamp(56px, 7vw, 96px); }
-.group > h2 { margin-bottom: clamp(22px, 3vw, 36px); }
-.grid { display: grid; gap: clamp(36px, 4vw, 52px) var(--gap); }
-
-/* One project: the picture and the title both link to its website */
-.show { display: grid; align-content: start; }
 .shots {
   display: block;
   border: 1px solid var(--line);
@@ -296,83 +282,60 @@ footer li a { display: inline-block; padding-block: 7px; }
   background: var(--raised);
 }
 .shots:hover { border-color: #555; }
-.shots:focus-visible { border-radius: var(--r); }
-
-/* The words under it */
-.show .text {
-  display: grid;
-  gap: 8px;
-  padding-top: 18px;
-  align-content: start;
-}
-.show h3 { display: flex; font-size: 21px; }
-.show h3 a {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-}
-.show h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
-.show h3 img { width: 28px; border-radius: 7px; }
-.show p { max-width: 54ch; }
-.big { margin-top: 2px; }
-.show .text p:not(.big, .links) { color: var(--soft); font-size: 15.5px; }
-.show .tech { font-size: 14px; }
-.show .links { margin-top: 2px; }
-
-/* Games: three to a row, so twelve games fill every row */
-.games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.game .shots img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-
-/* counterfoss: three launcher pictures in the space of one */
-.art {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  grid-template-rows: repeat(2, minmax(0, 1fr));
-  gap: 2px;
-  aspect-ratio: 16 / 9;
-  background: #000;
-}
-.game .art img { height: 100%; aspect-ratio: auto; }
-.art img:first-child { grid-row: span 2; }
-
-/* Phone apps: two screens side by side in a box */
-.apps { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-
-/* Three to a row, then four, so seven apps fill both rows */
-.apps .show { grid-column: span 4; }
-.apps .show:nth-child(n+4) { grid-column: span 3; }
-.pair, .desk { position: relative; aspect-ratio: 16 / 10; }
-.pair img, .desk img { position: absolute; box-shadow: 0 0 0 1px #ffffff1f; }
-.pair img {
-  width: 33%;
-  left: 14%;
-  top: 11%;
-  border-radius: 7% / 3.4%;
-}
-.pair img + img { left: 53%; top: 19%; }
-
-/* Epoch goes first: a browser window with the phone in front, words beside it */
-.feature { grid-template-columns: 1.5fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
-.feature .text { padding-top: 0; gap: 10px; }
-.feature h3 { font-size: clamp(24px, 2.6vw, 30px); }
-.feature h3 a { gap: 12px; }
-.feature h3 img { width: 36px; border-radius: 9px; }
-.feature .big { font-size: clamp(17px, 1.5vw, 19px); }
+.desk { position: relative; aspect-ratio: 16 / 9; }
 .desk img {
+  position: absolute;
   left: 6%;
   top: 9%;
   width: 118%;
   max-width: none;
   border-radius: 8px;
+  box-shadow: 0 0 0 1px #ffffff1f;
 }
 .desk img + img {
   left: auto;
   right: 5%;
-  top: 17%;
-  width: 23%;
+  top: 13%;
+  width: 21%;
   border-radius: 7% / 3.4%;
 }
+.feature .text { display: grid; gap: 10px; }
+.feature h3 { display: flex; font-size: clamp(24px, 2.6vw, 30px); }
+.feature h3 a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.feature h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.feature h3 img { width: 36px; border-radius: 9px; }
+.feature p { max-width: 54ch; }
+.feature .text p:not(.big, .links) { color: var(--soft); font-size: 15.5px; }
+.feature .big { font-size: clamp(17px, 1.5vw, 19px); }
+.feature .tech { font-size: 14px; }
+
+/* The rest. Four to a row, and new ones just carry on into the next row */
+.projects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 24px; }
+.project { display: flex; flex-direction: column; font-size: 15px; line-height: 1.45; }
+.project > a { text-decoration: none; }
+.project > a img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  outline: 1px solid #ffffff1f;
+  outline-offset: -1px;
+}
+.project > a:hover img { outline-color: #ffffff80; }
+.project h3 { margin-top: 12px; font-size: 17px; }
+.project > a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.project p { margin-top: 3px; color: var(--soft); }
+.project .links { margin-top: auto; padding-top: 2px; font-size: 14px; gap: 0 16px; }
+.project .links a:not(:last-child) { color: var(--ink); }   /* Play or Download, before Source */
+
+/* Phone apps: tall screens, as many to a row as fit */
+.phones { grid-template-columns: repeat(auto-fill, minmax(142px, 1fr)); }
+.phones .project > a img { aspect-ratio: 9 / 16; object-position: top; border-radius: 10px; }
 
 /* ---------- Work: one ledger, dates on the left ---------- */
 .note { color: var(--soft); font-size: 14px; }
@@ -637,12 +600,10 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
 
 /* ---------- Narrow windows ---------- */
 @media (max-width: 1080px) {
-  .games, .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .apps .show, .apps .show:nth-child(n+4) { grid-column: auto; }
+  .projects:not(.phones) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
   .head, .matrix .head, .idea, .feature, .run { grid-template-columns: minmax(0, 1fr); }
-  .feature .text { padding-top: 0; }
   .entry { grid-template-columns: minmax(0, 1fr); }
   .jobs .entry > div:first-child { display: flex; align-items: center; gap: 18px; }
   .when { padding-top: 0; white-space: nowrap; }
@@ -658,7 +619,7 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
   }
 }
 @media (max-width: 640px) {
-  .areas, .games, .apps { grid-template-columns: minmax(0, 1fr); }
+  .areas { grid-template-columns: minmax(0, 1fr); }
   .area { grid-template-rows: 150px auto; }
   .bar {
     flex-direction: column;
@@ -670,16 +631,14 @@ td.on::before { width: 14px; height: 14px; background: var(--ink); }
   .bar nav { justify-content: space-between; gap: 8px; }
   .bar nav a { font-size: 15px; }
   html { scroll-padding-top: 104px; }
-  /* the list of projects becomes one row you can swipe */
-  .jump {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    margin-inline: calc(-1 * var(--side));
-    padding-inline: var(--side);
-    scrollbar-width: none;
-  }
-  .jump::-webkit-scrollbar { display: none; }
-  .jump li { flex: none; }
+  .projects:not(.phones) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .project { font-size: 14.5px; }
+  /* phone apps become a list, with a small picture on the left */
+  .phones { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .phones .project { position: relative; padding-left: 92px; min-height: 92px; justify-content: center; }
+  .phones .project > a img { position: absolute; left: 0; top: 0; width: 74px; aspect-ratio: 4 / 5; }
+  .phones .project h3 { margin-top: 0; }
+  .phones .project .links { margin-top: 0; }
   .perms dl div { padding-inline: 16px; }
   .credits dl { grid-template-columns: minmax(0, 1fr); }
   th:first-child { width: 36%; }
